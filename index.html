@@ -1,0 +1,1820 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darioush Clapp</title>
+<meta name="description" content="Darioush Clapp builds software with AI and automation. Projects include Cavetto, Visor, CanvaSync, Slip, and Reva.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://darioushclapp.com/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Darioush Clapp">
+<meta property="og:title" content="Darioush Clapp">
+<meta property="og:description" content="Building everything I wish existed. Projects include Cavetto, Visor, CanvaSync, Slip, and Reva.">
+<meta property="og:url" content="https://darioushclapp.com/">
+<meta property="og:image" content="https://darioushclapp.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Darioush Clapp: Building everything I wish existed.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Darioush Clapp">
+<meta name="twitter:description" content="Building everything I wish existed.">
+<meta name="twitter:image" content="https://darioushclapp.com/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Darioush Clapp","url":"https://darioushclapp.com/","sameAs":["https://www.linkedin.com/in/darioushclapp","https://github.com/dsclapp6"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Rice University"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Titillium+Web:ital,wght@1,700&text=SLIP&display=swap">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('mode')==='dark')document.documentElement.dataset.mode='dark'}catch(e){}</script>
+<style>
+  /* ---------- rails take their colours from whichever page is on screen ---------- */
+  :root {
+    --n-bg: #fff; --n-ink: #111; --n-text: #3a3a3a; --n-soft: #444; --n-mute: #737373; --n-line: #e4e4e4; --n-big: #f4f4f4; --green: #3c6e42;
+    --r-ink: var(--n-ink); --r-mute: #737373; --r-mark: var(--green);
+    --snap: cubic-bezier(.16, 1, .3, 1);
+    --ease: cubic-bezier(.2, .8, .2, 1);
+    --pad-x: 180px;
+  }
+  :root[data-rail="cavetto"]   { --r-ink: #153b36; --r-mute: #5d7570; --r-mark: #286b5e; }
+  :root[data-rail="visor"]   { --r-ink: #ffffff; --r-mute: #8d9bbd; --r-mark: #c1c6c8; }
+  :root[data-rail="canvasync"] { --r-ink: #1d1c19; --r-mute: #6b665e; --r-mark: #3c6e42; }
+  :root[data-rail="slip"]      { --r-ink: #ffffff; --r-mute: #a2a3ae; --r-mark: #e10600; }
+
+  :root[data-rail="reva"]      { --r-ink: #342b2c; --r-mute: #7a6a6e; --r-mark: #b84250; }
+  :root[data-rail="pcs"]       { --r-ink: #eef0f3; --r-mute: #9aa2ad; --r-mark: #6fb6ff; }
+  :root[data-rail="v8"]        { --r-ink: #1e1a16; --r-mute: #6b6258; --r-mark: #b4410f; }
+  :root[data-rail="laser"]     { --r-ink: #f3f3f3; --r-mute: #9a9ca3; --r-mark: #ff4b3e; }
+
+
+  /* ---------- dark mode: the neutral pages invert, the light project palettes get night versions ---------- */
+  :root[data-mode="dark"] {
+    --n-bg: #0e0e0f; --n-ink: #f3f3f1; --n-text: #c4c4c0; --n-soft: #b4b4b0; --n-mute: #7d7d79; --n-line: #262627; --n-big: #161617; --green: #6cb874;
+    --r-mute: #8a8a86; color-scheme: dark;
+  }
+  :root[data-mode="dark"][data-rail="cavetto"]   { --r-ink: #e6f1ec; --r-mute: #82a098; --r-mark: #6cc3a8; }
+  :root[data-mode="dark"][data-rail="canvasync"] { --r-ink: #f0ece2; --r-mute: #8a857a; --r-mark: #7fb886; }
+  :root[data-mode="dark"][data-rail="v8"]        { --r-ink: #f1ece5; --r-mute: #988e82; --r-mark: #ef7a45; }
+  :root[data-mode="dark"][data-rail="reva"]      { --r-ink: #f6ecea; --r-mute: #9a8689; --r-mark: #e07a86; }
+  [data-mode="dark"] #cavetto   { --bg: #0d2420; --ink: #e6f1ec; --soft: #b9cdc6; --mute: #82a098; --accent: #6cc3a8; --rule: #6cc3a8; --chip: #6cc3a8; --chip-ink: #0d2420; --big: #112b26; --hair: rgba(230, 241, 236, .14); }
+  [data-mode="dark"] #canvasync { --bg: #1a1916; --ink: #f0ece2; --soft: #cbc5b8; --mute: #938d81; --accent: #7fb886; --rule: #7fb886; --chip: #7fb886; --chip-ink: #1a1916; --big: #211f1b; --hair: rgba(240, 236, 226, .12); }
+  [data-mode="dark"] #reva      { --bg: #1f1718; --ink: #f6ecea; --soft: #d6c5c7; --mute: #a39094; --accent: #e07a86; --rule: #e07a86; --chip: #e07a86; --chip-ink: #1f1718; --big: #271d1e; --hair: rgba(246, 236, 234, .12); }
+  [data-mode="dark"] #v8 { --bg: #1b1815; --ink: #f1ece5; --soft: #cfc6ba; --mute: #988e82; --accent: #ef7a45; --rule: #ef7a45; --chip: #ef7a45; --chip-ink: #1b1815; --big: #221e1a; --hair: rgba(241, 236, 229, .12); --panel: #221f1b; --wire: rgba(241, 236, 229, .5); }
+  [data-mode="dark"] .sync { background: #23221e; }
+  [data-mode="dark"] .sync path { stroke: rgba(240, 236, 226, .32); }
+  [data-mode="dark"] .sync circle { fill: #f0ece2; }
+  [data-mode="dark"] .sync circle.key, [data-mode="dark"] .sync circle.task { fill: #7fb886; }
+  [data-mode="dark"] .sync text { fill: #f0ece2; }
+  [data-mode="dark"] .sync text.small { fill: #a9a397; }
+  [data-mode="dark"] .sync text.cap { fill: #8a857a; }
+
+
+  /* ---------- phones and tablets: a counter in the corner opens a full-screen index ---------- */
+  .mnav, .sheet { display: none; }
+  @media (max-width: 1180px) {
+    .mnav {
+      position: fixed; top: 16px; right: 16px; z-index: 40;
+      display: flex; align-items: center; gap: 12px;
+      height: 34px; margin: 0; padding: 0 2px 0 8px;
+      border: 0; background: transparent; cursor: pointer;
+      font: inherit; font-size: 12px; letter-spacing: .04em; font-variant-numeric: tabular-nums;
+      color: var(--r-ink); transition: color .35s;
+      opacity: 0; animation: appear .9s var(--ease) 1.3s forwards;
+    }
+    .mnav .of { color: var(--r-mute); transition: color .35s; }
+    .mnav .num { display: flex; gap: .35em; transition: opacity .35s var(--ease); }
+    .mnav.top .num { opacity: 0; }
+    .mnav .bars { position: relative; width: 18px; height: 10px; }
+    .mnav .bars::before, .mnav .bars::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: currentColor; transition: transform .45s var(--snap), top .45s var(--snap); }
+    .mnav .bars::before { top: 0; }
+    .mnav .bars::after { top: 8px; }
+    .menu-open .mnav { color: var(--n-ink); background: transparent; }
+    .menu-open .mnav .num { opacity: 0; }
+    .menu-open .mnav .bars::before { top: 4px; transform: rotate(45deg); }
+    .menu-open .mnav .bars::after { top: 4px; transform: rotate(-45deg); }
+    .mnav:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+    .sheet {
+      position: fixed; inset: 0; z-index: 30;
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 80px 28px 48px;
+      background: var(--n-bg); color: var(--n-ink);
+      visibility: hidden; clip-path: inset(0 0 100% 0);
+      transition: clip-path .55s var(--snap), visibility 0s linear .55s;
+    }
+    .menu-open .sheet { visibility: visible; clip-path: inset(0); transition: clip-path .55s var(--snap), visibility 0s; }
+    .menu-open { overflow: hidden; }
+    .sheet ol { margin: 0; padding: 0; list-style: none; }
+    .sheet li { opacity: 0; translate: 0 18px; transition: opacity .3s, translate .3s; }
+    .menu-open .sheet li { opacity: 1; translate: 0 0; transition: opacity .5s var(--snap), translate .7s var(--snap); transition-delay: calc(var(--i) * 35ms + 120ms); }
+    .sheet a { display: inline-block; padding: 5px 0; font-size: clamp(1.7rem, 7.5vw, 2.6rem); font-weight: 600; letter-spacing: -.03em; color: var(--n-mute); transition: color .25s; }
+    .sheet li.sub a { padding: 3px 0 3px 22px; font-size: clamp(1.05rem, 4.4vw, 1.4rem); font-weight: 500; letter-spacing: -.01em; }
+    .sheet li.sub2 a { padding-left: 44px; font-size: clamp(.95rem, 3.9vw, 1.2rem); }
+    .sheet a.on { color: var(--n-ink); }
+    .sheet a:active { color: var(--n-ink); }
+  }
+
+  /* ---------- light / dark switch ---------- */
+  .mode {
+    position: fixed; top: 28px; left: 44px; z-index: 20;
+    display: grid; place-items: center;
+    width: 34px; height: 34px; margin: 0; padding: 0;
+    border: 0; background: transparent; color: var(--r-ink); cursor: pointer;
+    opacity: 0; animation: appear .9s var(--ease) 1.3s forwards;
+    transition: color .35s;
+  }
+  .mode svg { width: 18px; height: 18px; display: block; transition: rotate .5s var(--snap); }
+  .mode:hover svg { rotate: 20deg; }
+  [data-mode="dark"] .mode svg { rotate: 180deg; }
+  [data-mode="dark"] .mode:hover svg { rotate: 200deg; }
+  .mode:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  /* one page per scroll on desktop */
+  @media (min-height: 520px) {
+    html { scroll-snap-type: y mandatory; }
+  }
+  html, body { margin: 0; background: var(--n-bg); }
+  body {
+    color: var(--n-ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  [tabindex="-1"]:focus { outline: none; }
+  .skip {
+    position: fixed; top: 12px; left: 12px; z-index: 60;
+    padding: 10px 14px; font-size: 13px; font-weight: 600;
+    background: var(--n-ink); color: var(--n-bg);
+    translate: 0 -200%; transition: translate .3s var(--snap);
+  }
+  .skip:focus-visible { translate: 0 0; outline-offset: 2px; outline-color: var(--n-ink); }
+  ::selection { background: #3c6e42; color: #fff; }
+
+  /* ---------- side rails (mirror each other) ---------- */
+  .rail {
+    position: fixed; top: 0; bottom: 0; z-index: 10;
+    display: flex; flex-direction: column; justify-content: center;
+    width: 160px; pointer-events: none;
+    opacity: 0; animation: appear .9s var(--ease) 1.3s forwards;
+  }
+  .rail > * { pointer-events: auto; }
+  .rail.left { left: 0; padding-left: 44px; }
+  .rail.right { right: 0; padding-right: 44px; align-items: flex-end; }
+
+  .nav { list-style: none; margin: 0; padding: 0; }
+  .nav li { --s: 1; }
+  .nav a {
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+    padding: calc(6px * var(--s)) 0;
+    font-size: calc(12px * var(--s));
+    letter-spacing: .04em;
+    color: var(--r-mute);
+    transform: translateX(calc((var(--s) - 1) * 12px));
+    transition: font-size .45s var(--ease), padding .45s var(--ease), transform .45s var(--ease), color .35s;
+  }
+  .nav a.on { color: var(--r-ink); font-weight: 600; }
+  /* the bulge: hovered item swells, neighbours swell a little, everything else is pushed apart */
+  .nav li:hover { --s: 1.32; }
+  .nav li:has(+ li:hover), .nav li:hover + li { --s: 1.12; }
+  .nav li:has(+ li + li:hover), .nav li:hover + li + li { --s: 1.04; }
+  .nav li.sub { padding-left: 14px; }
+  .nav li.sub2 { padding-left: 28px; }
+  .nav li:hover a { color: var(--r-ink); }
+
+  .count { font-size: 12px; letter-spacing: .04em; color: var(--r-mute); font-variant-numeric: tabular-nums; transition: opacity .5s var(--ease), color .35s; }
+  .count.off { opacity: 0; }
+  .count b { font-weight: 600; color: var(--r-ink); transition: color .35s; }
+
+  /* ---------- pages: every section fills the screen ---------- */
+  .page {
+    --bg: var(--n-bg); --ink: var(--n-ink); --soft: var(--n-soft); --mute: var(--n-mute); --accent: var(--green); --rule: var(--green);
+    --chip: var(--green); --chip-ink: var(--n-bg); --big: var(--n-big); --hair: var(--n-line);
+    position: relative; isolation: isolate; overflow: clip;
+    min-height: 100vh; min-height: 100svh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 9vh var(--pad-x);
+    background: var(--bg); color: var(--ink);
+    scroll-snap-align: start; scroll-snap-stop: always;
+  }
+  .center { text-align: center; }
+
+  .chip {
+    display: inline-block; margin: 0 0 1.5rem; padding: 6px 10px 5px;
+    font-size: 10.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; line-height: 1.4;
+    background: var(--chip); color: var(--chip-ink);
+  }
+  .big {
+    position: absolute; z-index: -1;
+    font-size: min(100vh, 64vw); line-height: .78; font-weight: 700; letter-spacing: -.06em;
+    color: var(--big);
+    pointer-events: none; user-select: none;
+  }
+  .hero .big, .intro .big { left: 50%; top: 50%; translate: -50% -50%; font-size: clamp(14rem, 40vw, 36rem); font-weight: 600; }
+  /* the letter sits on the same centre line as the name (JS sets --cy to the name's middle) */
+  .hero .big { top: var(--cy, 50%); translate: -50% calc(-50% - .05em); }
+
+  /* hero */
+  .hero h1 { margin: 0 0 1.1rem; font-size: clamp(2.2rem, 5.2vw, 3.8rem); font-weight: 600; letter-spacing: -.03em; }
+  .hero p { margin: 0 0 2.2rem; color: var(--n-mute); font-size: 1rem; }
+  .hero .big { opacity: 0; animation: fade 1.6s var(--ease) .3s forwards; }
+  .links { display: flex; gap: 1.8rem; justify-content: center; font-size: .92rem; font-weight: 500; }
+  .links a { color: var(--green); border-bottom: 2px solid color-mix(in srgb, var(--green) 30%, transparent); padding-bottom: 2px; transition: border-color .25s; }
+  .links a:hover { border-color: var(--green); }
+  .step { opacity: 0; animation: appear .8s var(--ease) forwards; }
+  .step:nth-child(1) { animation-delay: .15s; }
+  .step:nth-child(2) { animation-delay: .6s; }
+  .step:nth-child(3) { animation-delay: 1.05s; }
+  /* scroll cue: a word, a line with a stroke running down it, and an arrowhead that nods the same way */
+  .cue {
+    position: absolute; left: 50%; bottom: max(22px, 4svh); translate: -50% 0;
+    display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 8px 16px;
+    color: var(--n-mute); opacity: 0; animation: fade 1.2s var(--ease) 2s forwards; transition: color .25s;
+  }
+  .cue b { font-size: 10.5px; font-weight: 700; letter-spacing: .2em; text-indent: .2em; text-transform: uppercase; }
+  .cue span { position: relative; display: block; width: 1.5px; height: 40px; overflow: hidden; background: color-mix(in srgb, currentColor 28%, transparent); }
+  .cue span::after {
+    content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 18px;
+    background: currentColor; translate: 0 -18px; animation: fall 2.4s cubic-bezier(.6, 0, .3, 1) 2.4s infinite;
+  }
+  .cue i { display: block; width: 9px; height: 9px; margin-top: -20px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; rotate: 45deg; animation: nod 2.4s cubic-bezier(.6, 0, .3, 1) 2.4s infinite; }
+  .cue:hover, .cue:focus-visible { color: var(--n-ink); }
+  @keyframes fall { 0% { translate: 0 -18px; } 70%, 100% { translate: 0 40px; } }
+  @keyframes nod { 0%, 55%, 100% { translate: 0 0; } 72% { translate: 0 4px; } }
+
+  /* about: the opening line on the left, the story and skills on the right */
+  .about .split { align-items: start; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .about h2 { margin: 0; font-size: clamp(2.3rem, 4.1vw, 3.9rem); font-weight: 650; line-height: 1.02; letter-spacing: -.035em; }
+  .about h2 em { font-style: normal; color: var(--green); }
+  .about .tag { margin: 1.3rem 0 0; max-width: 23rem; font-size: 1.04rem; line-height: 1.55; color: var(--n-mute); }
+  .about .story p { margin: 0 0 1.05rem; font-size: 1rem; line-height: 1.7; color: var(--n-text); }
+  .about .story p.soft { color: var(--n-mute); }
+  .skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 2rem 0 0; }
+  .skills h3 { margin: 0 0 .7rem; padding-top: .8rem; border-top: 3px solid var(--green); font-size: 10.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--n-ink); }
+  .skills ul { margin: 0; padding: 0; list-style: none; }
+  .skills li { padding: .32rem 0; font-size: .88rem; line-height: 1.35; color: var(--n-soft); }
+
+  /* quotes */
+  .quote figure { margin: 0; max-width: 46rem; }
+  .quote blockquote { margin: 0 0 2rem; font-size: clamp(1.6rem, 3.1vw, 2.55rem); line-height: 1.3; font-weight: 500; letter-spacing: -.02em; }
+  .quote figcaption { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--n-mute); }
+
+  /* experience */
+  .split {
+    width: min(1080px, 100%);
+    display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: clamp(40px, 6vw, 110px); align-items: center;
+  }
+  .experience h2 { margin: 0; font-size: clamp(2.1rem, 3.6vw, 3.4rem); font-weight: 650; line-height: 1.02; letter-spacing: -.03em; }
+  .experience .tag { margin: 1rem 0 1.6rem; font-size: 1rem; color: var(--n-mute); }
+  .experience .summary { margin: 0; max-width: 26rem; font-size: 1.02rem; line-height: 1.7; color: var(--n-soft); }
+  .jobs { margin: 0; padding: 0; list-style: none; counter-reset: job; border-top: 1px solid var(--n-line); }
+  .jobs li {
+    counter-increment: job;
+    display: grid; grid-template-columns: 3rem minmax(0, 1fr);
+    padding: 1.1rem 0; border-bottom: 1px solid var(--n-line);
+  }
+  .jobs li::before {
+    content: counter(job, decimal-leading-zero); grid-row: span 2; padding-top: .3rem;
+    font-size: 11px; font-weight: 700; letter-spacing: .14em; color: var(--green);
+  }
+  .jobs h3, .jobs p { grid-column: 2; }
+  .jobs h3 { margin: 0 0 .3rem; font-size: 1.02rem; font-weight: 600; letter-spacing: -.01em; }
+  .jobs p { margin: 0; font-size: .9rem; line-height: 1.6; color: var(--n-mute); }
+
+  /* projects intro */
+  .intro .lead { margin: 0 auto; max-width: 20em; font-size: clamp(1.8rem, 3.6vw, 3rem); font-weight: 500; line-height: 1.15; letter-spacing: -.025em; }
+  .intro .line { margin: 1.4rem auto 0; font-size: clamp(1.1rem, 1.8vw, 1.45rem); font-weight: 500; letter-spacing: -.01em; }
+
+  /* closing motto: a storm-coloured last page with fine rain falling behind it, and the sign-off at its foot */
+  .motto { --bg: #18222c; --ink: #f2f5f8; --mute: #9fb0c0; --rule: #c6d3df; --hair: rgba(242, 245, 248, .22); }
+  [data-mode="dark"] .motto { --bg: #0f161d; }
+  :root[data-rail="rain"] { --r-ink: #f2f5f8; --r-mute: #9fb0c0; --r-mark: #c6d3df; }
+  .motto > p { margin: 0; font-size: clamp(3rem, 9vw, 8.5rem); font-weight: 650; line-height: 1; letter-spacing: -.045em; }
+  .motto > p::after { content: ""; display: block; width: 56px; height: 4px; margin: .5em auto 0; background: var(--rule); }
+  .rain { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.4s var(--ease); }
+  .in .rain, .still .rain { opacity: 1; }
+  .end { position: absolute; left: 0; right: 0; bottom: max(28px, 5svh); padding: 0 24px; text-align: center; font-size: 12px; letter-spacing: .04em; color: var(--mute); }
+  .end p { margin: 1.2rem 0 0; }
+  .end .links a { color: var(--ink); border-color: var(--hair); }
+  .end .links a:hover { border-color: var(--ink); }
+
+  .index { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 0; margin: 2.6rem 0 0; padding: 0; list-style: none; font-size: .95rem; font-weight: 500; }
+  .index li { display: flex; align-items: center; }
+  .index .br { display: block; flex-basis: 100%; height: 0; }
+  .index .br.small { display: none; }
+  .index .br::before, .index .br:not(.small) + li::before { content: none; }
+  .index li + li::before { content: "|"; margin: 0 1.1rem; translate: 0 -.1em; font-weight: 300; color: var(--n-mute); opacity: .55; }
+  .index a { padding: 6px 0; border-bottom: 2px solid transparent; transition: border-color .25s; }
+  .index a:hover, .index a:focus-visible { border-color: var(--c, var(--green)); }
+  .index a:focus-visible { outline: none; }
+  .index a[href="#cavetto"] { --c: #286b5e; } .index a[href="#visor"] { --c: #00205b; } .index a[href="#canvasync"] { --c: #3c6e42; }
+  .index a[href="#pcs"] { --c: #3b82f6; } .index a[href="#v8"] { --c: #b4410f; } .index a[href="#laser"] { --c: #e5352b; }
+  [data-mode="dark"] .index a[href="#pcs"] { --c: #6fb6ff; } [data-mode="dark"] .index a[href="#v8"] { --c: #ef7a45; } [data-mode="dark"] .index a[href="#laser"] { --c: #ff4b3e; }
+  .index a[href="#slip"] { --c: #e10600; }  .index a[href="#reva"] { --c: #b84250; }
+  [data-mode="dark"] .index a[href="#cavetto"] { --c: #6cc3a8; } [data-mode="dark"] .index a[href="#visor"] { --c: #8d9bbd; } [data-mode="dark"] .index a[href="#canvasync"] { --c: #7fb886; }
+  [data-mode="dark"] .index a[href="#slip"] { --c: #ff3b30; } [data-mode="dark"] .index a[href="#reva"] { --c: #e07a86; }
+
+  /* testimonials */
+  .tw { width: min(1080px, 100%); }
+  .tw .list { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 5vw, 88px); align-items: start; }
+  .tw figure { margin: 0; padding-top: 1.6rem; border-top: 3px solid var(--green); }
+  .tw blockquote { margin: 0 0 1.6rem; font-size: 1.02rem; line-height: 1.75; color: var(--n-text); }
+  .tw figcaption { font-size: .92rem; font-weight: 600; }
+  .tw figcaption span { display: block; margin-top: .3rem; font-size: .82rem; font-weight: 400; color: var(--n-mute); }
+
+  /* contact */
+  .contact { --err: #b42318; }
+  [data-mode="dark"] .contact { --err: #ff8b80; }
+  .contact .split { align-items: start; }
+  .contact h2 { margin: 0; font-size: clamp(2.3rem, 4.1vw, 3.9rem); font-weight: 650; line-height: 1.02; letter-spacing: -.035em; }
+  .contact .tag { margin: 1.3rem 0 0; max-width: 23rem; font-size: 1.04rem; line-height: 1.55; color: var(--n-mute); }
+  .cform .f { margin: 0 0 1.35rem; }
+  .cform label { display: block; margin: 0 0 .35rem; font-size: 10.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--n-mute); }
+  .cform input, .cform textarea {
+    display: block; width: 100%; margin: 0; padding: .55rem 0 .6rem;
+    border: 0; border-bottom: 1px solid var(--n-line); border-radius: 0; background: transparent;
+    font: inherit; font-size: 1rem; line-height: 1.5; color: var(--n-ink);
+    transition: border-color .25s, box-shadow .25s;
+  }
+  .cform textarea { resize: vertical; min-height: 6.2rem; max-height: 40vh; }
+  .cform input:focus, .cform textarea:focus { outline: none; border-color: var(--n-ink); box-shadow: 0 1px 0 var(--n-ink); }
+  .cform .bad input, .cform .bad textarea { border-color: var(--err); box-shadow: 0 1px 0 var(--err); }
+  .cform .err { margin: .45rem 0 0; min-height: 0; font-size: .82rem; color: var(--err); }
+  .cform .err:empty { display: none; }
+  .cform .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+  .cform .ts:not(:empty) { margin: 0 0 1.2rem; }
+  .cform .act { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: 1.8rem; }
+  .cform button {
+    margin: 0; padding: 14px 30px; border: 0; border-radius: 0; cursor: pointer;
+    background: var(--n-ink); color: var(--n-bg); font: inherit; font-size: .92rem; font-weight: 600; letter-spacing: .02em;
+    transition: opacity .25s;
+  }
+  .cform button:hover { opacity: .82; }
+  .cform button[disabled] { opacity: .45; cursor: default; }
+  .cform .status { margin: 0; font-size: .88rem; color: var(--n-mute); }
+  .cform .status.bad { color: var(--err); }
+  .contact .sent { padding-top: 1.4rem; border-top: 3px solid var(--n-ink); }
+  .contact .sent:focus { outline: none; }
+  .contact .sent p { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.25; }
+
+  /* ---------- projects: one screen each, in the project's own colours ---------- */
+  .work { padding-block: 8vh; }
+  .work .grid {
+    position: relative;
+    width: min(1340px, 100%);
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+    grid-template-areas: "head media" "body media";
+    column-gap: clamp(40px, 5.4vw, 100px);
+  }
+  .work.flip .grid { grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); grid-template-areas: "media head" "media body"; }
+  .work .head { grid-area: head; align-self: end; container-type: inline-size; }
+  .work .body { grid-area: body; align-self: start; padding-top: 2rem; }
+  .work .media { grid-area: media; align-self: center; }
+  .work .big { left: -.04em; bottom: -.13em; }
+  .work.flip .big { left: auto; right: -.02em; }
+
+  .work h2 { margin: 0; font-size: min(16cqi, 5.4rem); line-height: .96; font-weight: 700; letter-spacing: -.035em; }
+  .work .tag { margin: 1rem 0 0; max-width: 24rem; font-size: 1.06rem; line-height: 1.45; color: var(--mute); }
+  .rule { display: block; width: 44px; height: 3px; margin: 0 0 1.5rem; background: var(--rule); }
+  .desc { margin: 0; max-width: 32rem; font-size: .98rem; line-height: 1.7; color: var(--soft); }
+  .site {
+    display: inline-flex; gap: .45em; margin-top: 1.6rem; padding-bottom: 3px;
+    font-size: .9rem; font-weight: 600; color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+  }
+  .site::after { content: "\2197"; transition: translate .3s var(--snap); }
+  .site:hover::after { translate: 2px -2px; }
+  .private { display: inline-flex; align-items: center; gap: .7em; margin-top: 1.6rem; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--mute); }
+
+  /* the picture is always shown whole, at its own proportions, inside a hairline that takes the accent on hover */
+  .media { position: relative; }
+  .frame { position: relative; display: block; background: var(--hair); outline: 2px solid transparent; outline-offset: 2px; transition: outline-color .3s, outline-offset .45s var(--snap); }
+  .frame::after { content: ""; position: absolute; inset: 0; border: 1px solid var(--hair); pointer-events: none; }
+  a.frame:hover, a.frame:focus-visible { outline-color: var(--accent); outline-offset: 8px; }
+  .frame picture, .frame img { display: block; width: 100%; height: auto; }
+
+  #cavetto   { --bg: #f7f8f2; --ink: #153b36; --soft: #2f4f4a; --mute: #5d7570; --accent: #286b5e; --rule: #286b5e; --chip: #286b5e; --chip-ink: #fff; --big: #ebefe4; --hair: rgba(21, 59, 54, .14); }
+  #visor   { --bg: #00205b; --ink: #fff; --soft: #dfe4ee; --mute: #aab4cc; --accent: #fff; --rule: #c1c6c8; --chip: #c1c6c8; --chip-ink: #00205b; --big: #0a2a67; --hair: rgba(255, 255, 255, .16); }
+  #canvasync { --bg: #f5f2ea; --ink: #1d1c19; --soft: #46433c; --mute: #6b665e; --accent: #3c6e42; --rule: #3c6e42; --chip: #3c6e42; --chip-ink: #fff; --big: #ebe6d8; --hair: rgba(29, 28, 25, .12); }
+  .slip      { --bg: #111217; --ink: #fff; --soft: #d6d7de; --mute: #a2a3ae; --accent: #e10600; --rule: #e10600; --chip: #e10600; --chip-ink: #fff; --big: rgba(225, 6, 0, .16); --hair: rgba(255, 255, 255, .14); }
+
+  #reva      { --bg: #fbf7f5; --ink: #342b2c; --soft: #594a4d; --mute: #7a6a6e; --accent: #b84250; --rule: #b84250; --chip: #b84250; --chip-ink: #fff; --big: #f3e7e4; --hair: rgba(52, 43, 44, .12); }
+
+  #pcs   { --bg: #1a1c20; --ink: #eef0f3; --soft: #c9ced6; --mute: #9aa2ad; --accent: #6fb6ff; --rule: #6fb6ff; --chip: #6fb6ff; --chip-ink: #0f1114; --big: #202328; --hair: rgba(255, 255, 255, .12); --panel: #202328; --wire: rgba(238, 240, 243, .5); }
+  #v8    { --bg: #f2f0ec; --ink: #1e1a16; --soft: #463f38; --mute: #6b6258; --accent: #b4410f; --rule: #b4410f; --chip: #b4410f; --chip-ink: #fff; --big: #e8e4dd; --hair: rgba(30, 26, 22, .13); --panel: #faf9f6; --wire: rgba(30, 26, 22, .55); }
+  #laser { --bg: #0d0e11; --ink: #f3f3f3; --soft: #cfd0d4; --mute: #9a9ca3; --accent: #ff4b3e; --rule: #ff4b3e; --chip: #ff4b3e; --chip-ink: #0d0e11; --big: #15161a; --hair: rgba(255, 255, 255, .1); --panel: #131418; --wire: rgba(243, 243, 243, .5); }
+
+  /* each project's own type */
+  #pcs h2, #pcs .big { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 600; letter-spacing: -.05em; }
+  #v8 h2, #v8 .big { font-weight: 800; text-transform: uppercase; letter-spacing: -.04em; }
+  #laser h2 { font-weight: 300; letter-spacing: -.04em; }
+  .desc + .desc { margin-top: .9rem; }
+
+  /* the hardware drawings: hairlines in the page's ink, the moving or live parts in its accent */
+  .diag { padding: clamp(16px, 2.4vw, 34px); background: var(--panel); }
+  .diag svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .diag path, .diag circle.o { fill: none; stroke: var(--wire); stroke-width: 1.3; }
+  .diag .hot { stroke: var(--accent); }
+  .diag .beam { stroke: var(--accent); stroke-width: 2; }
+  .diag .thick { stroke-width: 3; stroke: var(--ink); }
+  .diag .solid { fill: var(--ink); stroke: none; }
+  .diag .fill-hot { fill: var(--accent); stroke: none; }
+  .diag .faint { stroke: var(--hair); }
+  .diag text { font-family: inherit; fill: var(--ink); font-size: 15px; }
+  .diag text.cap { fill: var(--mute); font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; }
+  .diag text.note { fill: var(--mute); font-size: 13.5px; }
+  .diag path { stroke-dasharray: 1 1; }
+  .diag .chain { stroke-dasharray: 3 2.4; stroke-width: 2; opacity: .55; }
+  .diag .fade { stroke-dasharray: none; vector-effect: non-scaling-stroke; }
+  .diag svg.s text { font-size: 19px; } .diag svg.s text.cap { font-size: 14px; } .diag svg.s text.note { font-size: 16px; }
+  #cavetto h2, #cavetto .big { font-family: "Iowan Old Style", "Palatino Linotype", Charter, Georgia, serif; font-weight: 500; letter-spacing: -.015em; }
+  .slip h2, .slip .big { font-family: "Titillium Web", -apple-system, sans-serif; font-style: italic; font-weight: 700; text-transform: uppercase; letter-spacing: -.01em; }
+  .slip h2 { font-size: min(26cqi, 7rem); line-height: .9; }
+  #workbench h2 { font-size: min(17cqi, 5rem); }
+  #slip-gallery h2 { font-size: min(21cqi, 6rem); }
+  /* carbon fibre: a 2x2 twill of light-catching and shadowed tows, under a soft sheen and a vignette */
+  .slip {
+    background-image:
+      radial-gradient(120% 90% at 30% 35%, transparent 45%, rgba(0, 0, 0, .55)),
+      linear-gradient(118deg, rgba(255, 255, 255, .06), transparent 38%, transparent 62%, rgba(255, 255, 255, .025)),
+      url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16'><defs><linearGradient id='h' x2='0' y2='1'><stop offset='0' stop-color='%23131419'/><stop offset='.5' stop-color='%232a2c35'/><stop offset='1' stop-color='%23131419'/></linearGradient><linearGradient id='v'><stop offset='0' stop-color='%230e0f13'/><stop offset='.5' stop-color='%231c1d24'/><stop offset='1' stop-color='%230e0f13'/></linearGradient></defs><rect x='0' y='0' width='4' height='4' fill='url(%23h)'/><rect x='4' y='0' width='4' height='4' fill='url(%23h)'/><rect x='8' y='0' width='4' height='4' fill='url(%23v)'/><rect x='12' y='0' width='4' height='4' fill='url(%23v)'/><rect x='0' y='4' width='4' height='4' fill='url(%23h)'/><rect x='4' y='4' width='4' height='4' fill='url(%23v)'/><rect x='8' y='4' width='4' height='4' fill='url(%23v)'/><rect x='12' y='4' width='4' height='4' fill='url(%23h)'/><rect x='0' y='8' width='4' height='4' fill='url(%23v)'/><rect x='4' y='8' width='4' height='4' fill='url(%23v)'/><rect x='8' y='8' width='4' height='4' fill='url(%23h)'/><rect x='12' y='8' width='4' height='4' fill='url(%23h)'/><rect x='0' y='12' width='4' height='4' fill='url(%23v)'/><rect x='4' y='12' width='4' height='4' fill='url(%23h)'/><rect x='8' y='12' width='4' height='4' fill='url(%23h)'/><rect x='12' y='12' width='4' height='4' fill='url(%23v)'/></svg>");
+    background-size: auto, auto, 16px 16px;
+  }
+  .slip .site { color: var(--ink); border-color: var(--accent); }
+  .slip .site:hover { color: var(--accent); }
+
+  /* Slip's gallery: one picture at a time with its story beside it, the rest in a strip underneath */
+  .shots .cap { min-height: 12em; }
+  .shots .when .ch { margin-right: .6em; color: var(--mute); }
+  .shots .when { margin: 0 0 .5rem; font-size: 10.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
+  .shots h3 { margin: 0 0 .8rem; font-size: 1.35rem; font-weight: 600; letter-spacing: -.01em; }
+  .shots .steps { display: flex; align-items: center; gap: 1rem; margin-top: 1.4rem; font-size: 12px; letter-spacing: .04em; font-variant-numeric: tabular-nums; color: var(--mute); }
+  .shots .steps button, .lightbox button {
+    margin: 0; padding: 0; width: 38px; height: 38px; border: 1px solid var(--hair); border-radius: 0; background: transparent;
+    color: var(--ink); font: inherit; font-size: 1rem; cursor: pointer; transition: border-color .25s, color .25s;
+  }
+  .shots .steps button:hover, .lightbox button:hover { border-color: var(--accent); color: var(--accent); }
+  .shots .view { width: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; cursor: zoom-in; aspect-ratio: 16 / 9; background: rgba(0, 0, 0, .35); }
+  .shots .view:hover, .shots .view:focus-visible { outline-color: var(--accent); outline-offset: 8px; }
+  .shots .view img { width: 100%; height: 100%; object-fit: contain; }
+  .chapters { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 16px 0 0; }
+  .chapters button { padding: 4px 0; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--mute); font: inherit; font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+  .chapters button b { color: var(--accent); font-weight: 700; margin-right: 4px; }
+  .chapters button:hover, .chapters button[aria-current] { color: var(--ink); }
+  .chapters button[aria-current] { border-bottom-color: var(--accent); }
+  .thumbs { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 7 * 8px) / 8); gap: 8px; margin: 10px 0 0; padding: 0 0 8px; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--ink) 25%, transparent) transparent; }
+  .thumbs li { scroll-snap-align: start; }
+  .thumbs a { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--hair); opacity: .45; transition: opacity .25s; }
+  .thumbs a::after { content: ""; position: absolute; inset: 0; border: 2px solid transparent; transition: border-color .25s; }
+  .thumbs a:hover, .thumbs a:focus-visible, .thumbs a[aria-current] { opacity: 1; }
+  .thumbs a[aria-current]::after { border-color: var(--accent); }
+  .thumbs a:focus-visible { outline-offset: 3px; }
+  .thumbs img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  /* a picture from the gallery at full size */
+  .lightbox {
+    --ink: #fff; --hair: rgba(255, 255, 255, .22); --accent: #ff3b30;
+    width: 100vw; max-width: none; height: 100vh; max-height: none; margin: 0; padding: 4vh 4vw 0; border: 0;
+    background: rgba(10, 11, 14, .96); color: #fff;
+    flex-direction: column; align-items: center; justify-content: center; gap: 2.2vh;
+  }
+  .lightbox[open] { display: flex; }
+  .lightbox::backdrop { background: transparent; }
+  .lightbox img { display: block; max-width: 100%; max-height: calc(100vh - 150px); min-height: 0; object-fit: contain; }
+  .lightbox footer { display: flex; align-items: center; gap: 12px; width: min(100%, 980px); padding-bottom: 3vh; }
+  .lightbox footer p { flex: 1; margin: 0 8px; font-size: .9rem; line-height: 1.5; color: #c9cad2; }
+  .lightbox footer b { color: #fff; font-weight: 600; }
+  .lightbox .close { width: auto; padding: 0 14px; font-size: .85rem; font-weight: 600; }
+  html:has(.lightbox[open]) { overflow: hidden; }
+
+
+
+
+
+
+  /* CanvaSync: an assignment branches into today and its due date, fans out into tasks, each task gets a
+     completion date, and the dates chain down into submission; drawn once each time the page arrives */
+  .sync { padding: clamp(16px, 2.4vw, 34px); background: #fffdf8; }
+  .sync svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .sync path { fill: none; stroke: rgba(29, 28, 25, .3); stroke-width: 1.2; stroke-dasharray: 1 1; }
+  .sync circle { fill: #1d1c19; }
+  .sync circle.key, .sync circle.task { fill: #3c6e42; }
+  .sync text { font-family: inherit; fill: #1d1c19; }
+  .sync text.small { fill: #6f6a60; font-size: 12px; letter-spacing: .04em; }
+  .sync text.cap { fill: #8a8478; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; }
+  .sync text.task { font-size: 16px; }
+
+  .end .links { font-size: .88rem; letter-spacing: 0; }
+
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes px { from { transform: translate3d(0, var(--p, 0), 0); } to { transform: translate3d(0, calc(var(--p, 0) * -1), 0); } }
+  @keyframes leave { to { transform: translate3d(0, -24vh, 0); opacity: 0; } }
+
+  /* ---------- motion ---------- */
+  @media (prefers-reduced-motion: no-preference) {
+    /* timed entrances: they start as a page arrives and always run to the end */
+    .js .rv { opacity: 0; translate: 0 28px; transition: opacity .5s var(--snap), translate .85s var(--snap); transition-delay: calc(var(--i, 0) * 60ms + 40ms); }
+    .js .in .rv { opacity: 1; translate: 0 0; }
+    .js .chip { clip-path: inset(0 100% 0 0); transition: clip-path .6s var(--snap); }
+    .js .in .chip { clip-path: inset(0); }
+    .js .rule { scale: 0 1; transform-origin: 0 50%; transition: scale .8s var(--snap) .25s; }
+    .js .in .rule { scale: 1 1; }
+    .js .frame { opacity: 0; translate: 0 32px; transition: opacity .6s var(--snap) .14s, translate .9s var(--snap) .14s; }
+    .js .in .frame { opacity: 1; translate: 0 0; }
+  }
+  /* parallax is tied to the scroll position itself, so a page that has snapped into place is always at rest.
+     --p is each layer's depth; scroll-driven animations use it where supported, the script everywhere else */
+  @media (prefers-reduced-motion: no-preference) {
+    .big { --p: -30vh; }
+    .work .head { --p: 9vh; }
+    .work .body { --p: 13vh; }
+    .tw { --p: 7vh; }
+    .quote figure, .intro .wrap, .motto > p { --p: 9vh; }
+    .split > div { --p: 5vh; }
+    .jobs { --p: 11vh; }
+  }
+  @media (prefers-reduced-motion: no-preference) and (max-width: 860px) {
+    .split > .px, .work .head, .work .body, .tw { --p: 0; }
+    .big { --p: -16vh; }
+    .quote figure, .intro .wrap, .motto > p { --p: 6vh; }
+  }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .page { view-timeline: --sec block; }
+      .px { animation: px linear both; animation-timeline: --sec; }
+      .hero .inner { animation: leave linear both; animation-timeline: --sec; animation-range: exit 0% exit 100%; }
+      .hero .big { animation: fade 1.6s var(--ease) .3s both, px linear both; animation-timeline: auto, --sec; }
+    }
+    @media (prefers-reduced-motion: no-preference) and (max-width: 860px) {
+      .split > .px, .work .head, .work .body, .tw { animation: none; }
+    }
+  }
+
+  /* ---------- Slip's reel: it pins in place and each of its pages slides in over the one before ---------- */
+  .reel-bar, .reel-stop { display: none; }
+  .reel-on .reel { position: relative; height: calc(var(--n) * 100vh); }
+  .reel-on .reel-stop { display: block; position: absolute; left: 0; right: 0; height: 100vh; pointer-events: none; scroll-snap-align: start; scroll-snap-stop: always; }
+  .reel-on .track { position: sticky; top: 0; height: 100vh; overflow: clip; }
+  .reel-on .track > .page { position: absolute; inset: 0; height: 100%; min-height: 0; scroll-snap-align: none; }
+  /* the project being covered dims and steps back a little */
+  .reel-on .track > .page::after { content: ""; position: absolute; inset: 0; z-index: 9; background: #000; opacity: var(--dim, 0); pointer-events: none; }
+  .reel-on .work .grid { scale: calc(var(--fit, 1) * (1 - var(--o, 0) * .07)); }
+  /* on a short screen, a project a little taller than it is scaled down to fill exactly one page */
+  .reel-on .work.fitted { height: 100vh; min-height: 0; }
+  /* tabs along the foot of the reel: the mark under them follows the scroll */
+  .reel-on .reel-bar {
+    display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); position: absolute; left: 50%; bottom: max(14px, 2.4vh); z-index: 50; translate: -50% 0;
+    width: min(390px, calc(100vw - 48px)); border-bottom: 2px solid color-mix(in srgb, var(--r-ink) 20%, transparent);
+  }
+  .reel-bar a { padding: 8px 4px 9px; text-align: center; font-size: 10.5px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; color: var(--r-mute); transition: color .3s; }
+  .reel-bar a:hover, .reel-bar a.on { color: var(--r-ink); }
+  .reel-bar a:focus-visible { outline-offset: -2px; }
+  .reel-bar .mark { position: absolute; left: 0; bottom: -2px; width: calc(100% / var(--n)); height: 2px; background: var(--r-mark); translate: calc(var(--p, 0) * 100%) 0; }
+  /* inside a project that is sliding in, each layer arrives at its own pace: the letter sweeps, the picture trails */
+  @media (prefers-reduced-motion: no-preference) {
+    .reel-on .track > .page .big { translate: calc(var(--u, 0) * 34vw) 0; }
+    .reel-on .track > .page .head { translate: calc(var(--u, 0) * 8vw) 0; }
+    .reel-on .track > .page .body { translate: calc(var(--u, 0) * 15vw) 0; }
+    .reel-on .track > .page .media { translate: calc(var(--u, 0) * 26vw) 0; }
+  }
+
+  @media (max-width: 1180px) {
+    :root { --pad-x: 56px; }
+    .rail { display: none; }
+    .mode { top: 16px; left: 16px; color: var(--n-ink); }
+    /* on pages taller than the screen the corner controls float over text, so they carry the page colour */
+    .mode, .mnav { background: var(--page-bg, var(--n-bg)); transition: color .35s, background-color .35s; }
+    [data-rail] .mode { color: var(--r-ink); }
+  }
+  @media (min-width: 861px) and (max-height: 780px) {
+    .page { padding-block: 7vh; }
+    .work { padding-block: 6vh; }
+    .chip { margin-bottom: 1.1rem; }
+    .work .body { padding-top: 1.5rem; }
+    .desc { font-size: .92rem; line-height: 1.62; }
+    .rule { margin-bottom: 1.1rem; }
+    .site, .private { margin-top: 1.2rem; }
+    .about .story p { font-size: .94rem; line-height: 1.62; margin-bottom: .85rem; }
+    .skills { margin-top: 1.4rem; }
+    .skills li { padding: .22rem 0; font-size: .84rem; }
+    .jobs li { padding: .9rem 0; }
+    .tw blockquote { font-size: .96rem; line-height: 1.7; }
+  }
+  @media (max-width: 960px) {
+    .split, .about .split, .tw .list { grid-template-columns: minmax(0, 1fr); }
+    .split { gap: 2.6rem; }
+    .tw .list { gap: 3rem; }
+  }
+  @media (max-width: 860px) {
+    :root { --pad-x: 22px; }
+    .page { padding-block: max(72px, 10svh) 8svh; }
+    .work .grid, .work.flip .grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "media" "body"; }
+    .work .head { align-self: start; }
+    .work .media, .work.flip .media { margin: 1.6rem 0 0; }
+    .work .body { padding-top: 2.2rem; }
+    .work .tag { margin-top: .7rem; }
+    .chip { margin-bottom: 1.1rem; }
+    .rule { margin-bottom: 1.1rem; }
+    .site, .private { margin-top: 1.2rem; }
+    .work .big { font-size: 120vw; bottom: auto; top: 6vh; }
+    .thumbs { grid-auto-columns: calc((100% - 3 * 8px) / 4); }
+    .shots .cap { min-height: 0; }
+    .work .tag { font-size: 1rem; }
+    .desc { font-size: .94rem; line-height: 1.62; }
+    .quote blockquote { font-size: 1.5rem; }
+  }
+  @media (max-width: 700px) {
+    .sync text.task { font-size: 15px; }
+    .index .br.small { display: block; }
+    .index .br.small + li::before { content: none; }
+    .skills { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .skills h3 { margin-bottom: .55rem; }
+    .skills ul { display: flex; flex-wrap: wrap; gap: 2px 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .step, .rail, .hero .big, .mode, .mnav, .cue { opacity: 1; animation: none; }
+    .cue span::after { animation: none; translate: 0 22px; }
+    .cue i { animation: none; }
+    .sheet, .sheet li { transition: none !important; }
+    .nav a { transition: color .2s; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<button class="mode" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+  <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 1.75a8.25 8.25 0 0 1 0 16.5z" fill="currentColor"/></svg>
+</button>
+<button class="mnav top" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open the section index">
+  <span class="num" aria-hidden="true"><b class="mn">01</b><span class="of">/ 14</span></span><span class="bars" aria-hidden="true"></span>
+</button>
+<nav class="sheet" id="sheet" aria-label="Sections">
+  <ol>
+    <li style="--i:0"><a href="#top">Home</a></li>
+    <li style="--i:1"><a href="#about">About</a></li>
+    <li style="--i:2"><a href="#experience">Experience</a></li>
+    <li style="--i:3"><a href="#projects">Projects</a></li>
+    <li class="sub" style="--i:4"><a href="#visor">Visor</a></li>
+    <li class="sub" style="--i:5"><a href="#reva">Reva</a></li>
+    <li class="sub" style="--i:6"><a href="#slip">Slip</a></li>
+    <li class="sub sub2" style="--i:7"><a href="#workbench">Engine builder</a></li>
+    
+    <li class="sub" style="--i:9"><a href="#canvasync">CanvaSync</a></li>
+    
+    <li class="sub" style="--i:11"><a href="#cavetto">Cavetto</a></li>
+    <li class="sub" style="--i:12"><a href="#pcs">PCs</a></li>
+    <li class="sub" style="--i:13"><a href="#v8">V8 engine</a></li>
+    <li class="sub" style="--i:14"><a href="#laser">Laser mic</a></li>
+    <li style="--i:15"><a href="#testimonials">Testimonials</a></li>
+    <li style="--i:16"><a href="#contact">Contact</a></li>
+  </ol>
+</nav>
+<aside class="rail left" aria-label="Sections">
+  <ul class="nav">
+    <li><a href="#top">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li class="sub"><a href="#visor">Visor</a></li>
+    <li class="sub"><a href="#reva">Reva</a></li>
+    <li class="sub"><a href="#slip">Slip</a></li>
+    <li class="sub sub2"><a href="#workbench">Engine builder</a></li>
+    
+    <li class="sub"><a href="#canvasync">CanvaSync</a></li>
+    
+    <li class="sub"><a href="#cavetto">Cavetto</a></li>
+    <li class="sub"><a href="#pcs">PCs</a></li>
+    <li class="sub"><a href="#v8">V8 engine</a></li>
+    <li class="sub"><a href="#laser">Laser mic</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</aside>
+<aside class="rail right" aria-hidden="true">
+  <span class="count"><b id="n">00</b> / 14</span>
+</aside>
+
+<main id="main" tabindex="-1">
+  <section class="page hero center" id="top">
+    <span class="big px" aria-hidden="true">D</span>
+    <div class="inner">
+      <h1 class="step">Darioush Clapp</h1>
+      <p class="step">Building everything I wish existed.</p>
+      <nav class="links step">
+        <a href="https://www.linkedin.com/in/darioushclapp" target="_blank" rel="me noopener">LinkedIn</a>
+        <a href="https://github.com/dsclapp6" target="_blank" rel="me noopener">GitHub</a>
+      </nav>
+    </div>
+    <a class="cue" href="#about" aria-label="Scroll to the next page"><b aria-hidden="true">Scroll</b><span></span><i></i></a>
+  </section>
+
+  <section class="page about" id="about">
+    <div class="split">
+      <div class="px">
+        <span class="chip">About</span>
+        <h2 class="rv" style="--i:1">I started building when I was <em>eight.</em></h2>
+        <p class="tag rv" style="--i:2">Wiring elevators in Minecraft and asking mom for more time on late-night Scratch projects. I haven&rsquo;t stopped since.</p>
+      </div>
+      <div class="story px">
+        <p class="rv" style="--i:2">I study management at Rice University, with a minor in entrepreneurship, and spend most of my free time building. Lately that means AI tools that take repetitive work off people&rsquo;s plates, so they can focus on the parts that need their judgment. I want to help make AI a safe, practical part of everyday life and work.</p>
+        <p class="rv" style="--i:3">Most of what I make starts with a problem I&rsquo;ve hit myself or seen around me, like a degree that&rsquo;s hard to plan or a deadline buried in a syllabus. I like to learn a field from first principles before I build in it, which is how a management student ends up reading about valvetrains and building codes. Little of what I build works the first time, and finding out why is how I learn.</p>
+        <p class="soft rv" style="--i:4">Outside of work, I&rsquo;m usually cooking, skiing, taking photos, playing piano or guitar, traveling, catching up on new tech or somewhere near an engine.</p>
+        <div class="skills">
+          <div class="rv" style="--i:5"><h3>Build</h3><ul><li>Applied AI</li><li>Claude Code</li><li>Automation</li><li>Full-stack web</li><li>3D &amp; WebGL</li></ul></div>
+          <div class="rv" style="--i:6"><h3>Product</h3><ul><li>Product development</li><li>Research &amp; development</li><li>Project management</li><li>Go-to-market</li></ul></div>
+          <div class="rv" style="--i:7"><h3>People</h3><ul><li>Leadership</li><li>Communication</li><li>Negotiation</li><li>Critical thinking</li><li>Creativity &amp; innovation</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page quote center" aria-label="Recommendation">
+    <figure class="px">
+      <blockquote class="rv">&ldquo;He is creative, determined, and solution-oriented.&rdquo;</blockquote>
+      <figcaption class="rv" style="--i:3">Danny Howe, Laird Norton Company</figcaption>
+    </figure>
+  </section>
+
+  <section class="page experience" id="experience">
+    <div class="split">
+      <div class="px">
+        <span class="chip">Experience</span>
+        <h2 class="rv" style="--i:1">Laird Norton Company</h2>
+        <p class="tag rv" style="--i:2">Intern &middot; Summer 2026</p>
+        <p class="summary rv" style="--i:3">Over the summer I built AI and automation tools for teams across the company. Five of those projects:</p>
+      </div>
+      <ol class="jobs px">
+        <li class="rv" style="--i:2"><h3>NDA review automation</h3><p>Automated the review and revision of nondisclosure agreements for the legal team.</p></li>
+        <li class="rv" style="--i:3"><h3>Real estate performance dashboard</h3><p>A Claude skill I built for the team: they upload the latest data and run it to get a dashboard of how the real estate portfolio is performing.</p></li>
+        <li class="rv" style="--i:4"><h3>Equity investment spreadsheets</h3><p>Spreadsheets the team runs each quarter to bring the analysis of equity investments up to date.</p></li>
+        <li class="rv" style="--i:5"><h3>Survey automation tool</h3><p>A tool that automates the company&rsquo;s internal survey process, saving thousands annually.</p></li>
+        <li class="rv" style="--i:6"><h3>Travel cost analysis</h3><p>A tool that analyzes travel costs to forecast the reimbursement budget for company meetings.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="page quote center" aria-label="Recommendation">
+    <figure class="px">
+      <blockquote class="rv">&ldquo;What impressed me most was his ability to ask the right questions, quickly learn new concepts, and adapt when challenges arose.&rdquo;</blockquote>
+      <figcaption class="rv" style="--i:3">Deva Hasson, President, Laird Norton</figcaption>
+    </figure>
+  </section>
+
+  <section class="page intro center" id="projects">
+    <span class="big px" aria-hidden="true">P</span>
+    <div class="wrap px">
+      <span class="chip">Projects</span>
+      <p class="lead rv" style="--i:1">Driven by curiosity and a passion for optimization.</p>
+      <p class="line rv" style="--i:2">Growth doesn&rsquo;t happen in comfort.</p>
+      <ul class="index">
+        <li class="rv" style="--i:3"><a href="#visor">Visor</a></li>
+        <li class="rv" style="--i:4"><a href="#reva">Reva</a></li>
+        <li class="rv" style="--i:5"><a href="#slip">Slip</a></li>
+        <li class="br small" aria-hidden="true"></li>
+        <li class="rv" style="--i:6"><a href="#canvasync">CanvaSync</a></li>
+        
+        <li class="rv" style="--i:8"><a href="#cavetto">Cavetto</a></li>
+        <li class="br" aria-hidden="true"></li>
+        <li class="rv" style="--i:9"><a href="#pcs">PCs</a></li>
+        <li class="rv" style="--i:10"><a href="#v8">V8 engine</a></li>
+        <li class="rv" style="--i:11"><a href="#laser">Laser mic</a></li>
+      </ul>
+    </div>
+  </section>
+
+    <section class="page work" id="visor" data-theme="visor" aria-labelledby="h-visor">
+      <span class="big px" aria-hidden="true">V</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Education</span>
+          <h2 class="rv" style="--i:1" id="h-visor">Visor</h2>
+          <p class="tag rv" style="--i:2">One plan for a whole Rice degree</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">Most Rice students plan their degrees by piecing together the course catalog, their degree audit and advice from older students. Visor puts all of it in one plan. It knows every undergraduate course and the requirements for all 50-plus majors, can fill a student&rsquo;s open semesters automatically, prerequisites first, and shows anonymous reviews from students who already took each course. I launched it right before course registration, and it reached 150 users in about a week. It runs on a Raspberry Pi I set up myself, with students&rsquo; records protected by encryption and hashing.</p>
+          <a class="site rv" style="--i:4" href="https://rice.visordp.com" target="_blank" rel="noopener">rice.visordp.com</a>
+        </div>
+        <div class="media">
+          <a class="frame" href="https://rice.visordp.com" target="_blank" rel="noopener" aria-label="Open Visor in a new tab"><picture><source type="image/webp" srcset="img/visordp-900.webp 900w, img/visordp-1440.webp 1440w" sizes="(max-width: 860px) calc(100vw - 44px), (max-width: 1180px) calc((100vw - 112px) * .6), min(calc((100vw - 360px) * .6), 820px)"><img src="img/visordp.jpg" alt="Visor landing page inviting students to plan their Rice degree, beside a semester plan" width="1440" height="813" loading="lazy" decoding="async"></picture></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page work flip" id="reva" data-theme="reva" aria-labelledby="h-reva">
+      <span class="big px" aria-hidden="true">R</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Health</span>
+          <h2 class="rv" style="--i:1" id="h-reva">Reva</h2>
+          <p class="tag rv" style="--i:2">Helping patients walk into every appointment prepared</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">Appointments are short, and the records that explain your health are often scattered across providers, PDFs in your inbox and notes on your phone. Reva brings them into one history, so patients can understand their own health and arrive at a visit ready to take part in the conversation. It reads records on the device, writes a brief that cites the exact page behind each point, and keeps a recording and transcript of the visit to come back to. Two teammates and I built it in 24 hours at HackRice, my first hackathon.</p>
+          <a class="site rv" style="--i:4" href="https://revamed.health" target="_blank" rel="noopener">revamed.health</a>
+        </div>
+        <div class="media">
+          <a class="frame" href="https://revamed.health" target="_blank" rel="noopener" aria-label="Open Reva in a new tab"><picture><source type="image/webp" srcset="img/reva-900.webp 900w, img/reva-1440.webp 1440w" sizes="(max-width: 860px) calc(100vw - 44px), (max-width: 1180px) calc((100vw - 112px) * .6), min(calc((100vw - 360px) * .6), 820px)"><img src="img/reva.jpg" alt="Reva dashboard with an upcoming visit, recent records and allergies" width="1440" height="813" loading="lazy" decoding="async"></picture></a>
+        </div>
+      </div>
+    </section>
+
+  
+  <div class="reel" id="reel">
+    <div class="track">
+    <section class="page work slip" id="slip" data-theme="slip" aria-labelledby="h-slip">
+      <span class="big px" aria-hidden="true">S</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Racing</span>
+          <h2 class="rv" style="--i:1" id="h-slip">Slip</h2>
+          <p class="tag rv" style="--i:2">Real racing physics, no console required</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">After my first Formula 1 race, I wanted to drive the circuit I had just watched, and I couldn&rsquo;t find a browser game that took the driving seriously. So I started building one. Slip models tires, aerodynamics and drivetrains closely enough that a modern Formula 1 car and an old road car feel like different machines. You can work your way up through a career, race for a ranking or open a room for your friends, on a laptop or a phone, with nothing to download.</p>
+          <a class="site rv" style="--i:4" href="https://slip.darioushclapp.com" target="_blank" rel="noopener">slip.darioushclapp.com</a>
+        </div>
+        <div class="media">
+          <a class="frame" href="https://slip.darioushclapp.com" target="_blank" rel="noopener" aria-label="Open Slip in a new tab"><picture><source type="image/webp" srcset="img/slip-900.webp 900w, img/slip-1440.webp 1440w" sizes="(max-width: 860px) calc(100vw - 44px), (max-width: 1180px) calc((100vw - 112px) * .6), min(calc((100vw - 360px) * .6), 820px)"><img src="img/slip.jpg" alt="Slip’s landing screen: three illustrated cards for Campaign, Competitive and Freeplay" width="1440" height="813" loading="lazy" decoding="async"></picture></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page work slip flip" id="workbench" data-theme="slip" aria-labelledby="h-workbench">
+      <span class="big px" aria-hidden="true">E</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Slip</span>
+          <h2 class="rv" style="--i:1" id="h-workbench">Engine builder</h2>
+          <p class="tag rv" style="--i:2">Design an engine from scratch, then drive it</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">Anything with an engine has always pulled me in, and the workbench is where Slip lets you design your own. Pick a layout, from an inline four to a Wankel rotary, then choose the bore, stroke, compression and turbo. A cutaway shows the pistons and valves moving, a dyno charts the power and torque, and each build comes with an estimate of how long it would last and what it would cost to make. Every choice changes the engine&rsquo;s character, and when you like what you&rsquo;ve built, you can fit it to a car and take it for a drive.</p>
+          <a class="site rv" style="--i:4" href="https://github.com/dsclapp6/slip-engine-builder" target="_blank" rel="noopener">Engine Builder on GitHub</a>
+        </div>
+        <div class="media">
+          <a class="frame" href="https://github.com/dsclapp6/slip-engine-builder" target="_blank" rel="noopener" aria-label="Open the engine builder in a new tab"><picture><source type="image/webp" srcset="img/workbench-900.webp 900w, img/workbench-1440.webp 1440w" sizes="(max-width: 860px) calc(100vw - 44px), (max-width: 1180px) calc((100vw - 112px) * .6), min(calc((100vw - 360px) * .6), 820px)"><img src="img/workbench.jpg" alt="The engine builder: a cutaway of a turbocharged inline four beside its settings, with a dyno chart of power and torque and live readings" width="1440" height="813" loading="lazy" decoding="async"></picture></a>
+        </div>
+      </div>
+    </section>
+
+    
+      <nav class="reel-bar" aria-label="Slip">
+        <a href="#slip">Slip</a><a href="#workbench">Engine builder</a>
+        <span class="mark" aria-hidden="true"></span>
+      </nav>
+    </div>
+  </div>
+
+    <section class="page work flip" id="canvasync" data-theme="canvasync" aria-labelledby="h-canvasync">
+      <span class="big px" aria-hidden="true">S</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Productivity</span>
+          <h2 class="rv" style="--i:1" id="h-canvasync">CanvaSync</h2>
+          <p class="tag rv" style="--i:2">Every course deadline, turned into a plan</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">I built CanvaSync to keep my classes, assignments and deadlines on one calendar.</p>
+          <span class="private rv" style="--i:4">Personal project</span>
+        </div>
+        <div class="media">
+          <div class="frame sync" role="img" aria-label="An essay assignment branches into today and its due date, then into a series of tasks; each task has a completion date, and the dates chain in order down to submission"><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section class="page work flip" id="cavetto" data-theme="cavetto" aria-labelledby="h-cavetto">
+      <span class="big px" aria-hidden="true">C</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Architecture</span>
+          <h2 class="rv" style="--i:1" id="h-cavetto">Cavetto</h2>
+          <p class="tag rv" style="--i:2">From an idea for a home to the drawings that build it</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">I wanted to see how far someone could get designing their own home if drawing a floor plan was all they had to learn. The idea behind Cavetto was to draw it once, walk through it in 3D and get the elevations and sections from the same drawing.</p>
+          <a class="site rv" style="--i:4" href="https://cavetto.darioushclapp.com" target="_blank" rel="noopener">cavetto.darioushclapp.com</a>
+        </div>
+        <div class="media">
+          <a class="frame" href="https://cavetto.darioushclapp.com" target="_blank" rel="noopener" aria-label="Open Cavetto in a new tab"><picture><source type="image/webp" srcset="img/cavetto-900.webp 900w, img/cavetto-1440.webp 1440w, img/cavetto-1800.webp 1800w" sizes="(max-width: 860px) calc(100vw - 44px), (max-width: 1180px) calc((100vw - 112px) * .6), min(calc((100vw - 360px) * .6), 820px)"><img src="img/cavetto.jpg" alt="Cavetto editor showing the floor plans of a two-storey house, with drawing tools and layers" width="1800" height="1016" loading="lazy" decoding="async"></picture></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page work" id="pcs" data-theme="pcs" aria-labelledby="h-pcs">
+      <span class="big px" aria-hidden="true">P</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Hardware</span>
+          <h2 class="rv" style="--i:1" id="h-pcs">PC builds</h2>
+          <p class="tag rv" style="--i:2">Building and upgrading my own computers since sixth grade</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">I built my first PC in sixth grade, and I have built and modified a few more since. A build only works when every part agrees with the others: the processor has to suit the motherboard, the power supply has to carry the whole load, and the cooling has to keep up with both. Each build has been practice in checking those details, and in tracing a problem back to the one part that is causing it.</p>
+          <span class="private rv" style="--i:4">Personal builds</span>
+        </div>
+        <div class="media">
+          <div class="frame diag" role="img" aria-label="My PC seen through its side panel, assembled part by part: the motherboard, the round cooler on the processor with its lit ring, memory, the graphics card and the power supply under its cover, then the neatly bundled cables, after which the cooler&#39;s fan and the fans along the back, top and front start to spin"><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page work flip" id="v8" data-theme="v8" aria-labelledby="h-v8">
+      <span class="big px" aria-hidden="true">8</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Mechanical</span>
+          <h2 class="rv" style="--i:1" id="h-v8">V8 engine</h2>
+          <p class="tag rv" style="--i:2">A working all-metal V8, built by hand</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">I have always been drawn to anything with an engine, so I wanted to understand one from the inside. I built a working all-metal V8 with its valvetrain exposed: the crankshaft, connecting rods and pistons first, then four overhead camshafts and the two timing chains that tie them to the crank. The cams turn at half the crankshaft&rsquo;s speed, and every valve has to open at the right point in its piston&rsquo;s stroke, so the timing has to be exact. When it runs, the whole engine moves as one.</p>
+          <span class="private rv" style="--i:4">Personal build</span>
+        </div>
+        <div class="media">
+          <div class="frame diag" role="img" aria-label="Front view of a V8: two banks of cylinders set in a V above the crankshaft, with connecting rods turning the crankshaft as the pistons rise and fall, and a timing chain on each bank driving two overhead camshafts at half the crankshaft's speed"><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page work" id="laser" data-theme="laser" aria-labelledby="h-laser">
+      <span class="big px" aria-hidden="true">L</span>
+      <div class="grid">
+        <header class="head px">
+          <span class="chip">Electronics</span>
+          <h2 class="rv" style="--i:1" id="h-laser">Laser microphone</h2>
+          <p class="tag rv" style="--i:2">Hearing a room through the vibrations of its window</p>
+        </header>
+        <div class="body px">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="desc rv" style="--i:3">Sound makes a window vibrate slightly, and a laser microphone turns that vibration back into sound. I aimed a laser at a pane of glass and caught the reflection on a photodiode. Then I snapped the microphone off a small amplifier board, soldered the diode in its place and wired the board to an audio jack.</p>
+          <p class="desc rv" style="--i:4">The first time I listened, I had accidentally built a radio: the diode&rsquo;s leads were acting as an antenna and picking up other signals. Rather than start over, I treated the noise as a clue. A ceramic capacitor across the leads gave those high frequencies a path away from the amplifier, and the room came through clearly.</p>
+        </div>
+        <div class="media">
+          <div class="frame diag" role="img" aria-label="A laser beam reflects off a window that vibrates with sound in the room, lands on a photodiode, and the signal passes through a ceramic capacitor and a microphone amplifier to an audio jack"><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+  <section class="page testimonials" id="testimonials">
+    <div class="tw px">
+      <span class="chip">Testimonials</span>
+      <div class="list">
+        <figure class="rv" style="--i:1">
+          <blockquote>&ldquo;Darioush is a talented and capable individual with skills beyond his years. It was a pleasure to work with him at the Laird Norton Company, where he built several AI models for various LNC departments this summer. I&rsquo;m impressed with his knowledge of new technologies, especially in Artificial Intelligence. He is creative, determined, and solution-oriented when he takes on a project. He works independently and frequently delivers results quickly and efficiently. I&rsquo;m excited to follow Darioush&rsquo;s career. He is destined for great things.&rdquo;</blockquote>
+          <figcaption>Danny Howe<span>Vice President of Family Programs and Communications, Laird Norton Company</span></figcaption>
+        </figure>
+        <figure class="rv" style="--i:3">
+          <blockquote>&ldquo;Darioush interned on my team this past summer, where he helped automate several critical workflows. From day one, he demonstrated strong analytical thinking, intellectual curiosity, and a thoughtful approach to solving problems. What impressed me most was his ability to ask the right questions, quickly learn new concepts, and adapt when challenges arose. He made meaningful contributions in a short period of time and consistently approached his work with professionalism, enthusiasm, and a collaborative mindset. I highly recommend Darioush and look forward to supporting his success in the coming years.&rdquo;</blockquote>
+          <figcaption>Deva Hasson<span>President, Laird Norton</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="page contact" id="contact" aria-labelledby="h-contact">
+    <div class="split">
+      <div class="px">
+        <span class="chip">Contact</span>
+        <h2 class="rv" style="--i:1" id="h-contact">Send me a note.</h2>
+        <p class="tag rv" style="--i:2">A project, an opportunity or a question about something here. Your message comes straight to my inbox, and I&rsquo;ll reply by email.</p>
+      </div>
+      <div class="px">
+        <a class="site rv" href="https://darioushclapp.com/#contact">Contact me on my site</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="page motto center" data-theme="rain" aria-label="Motto">
+    <canvas class="rain" aria-hidden="true"></canvas>
+    <p class="rv px">Embrace the rain</p>
+    <footer class="end">
+      <nav class="links" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/darioushclapp" target="_blank" rel="me noopener">LinkedIn</a>
+        <a href="https://github.com/dsclapp6" target="_blank" rel="me noopener">GitHub</a>
+      </nav>
+      <p>Darioush Clapp &middot; 2026</p>
+    </footer>
+  </section>
+</main>
+
+
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+  const pages = [...document.querySelectorAll('main .page')];
+  const named = pages.filter(s => s.id);
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+  // ---------- Slip's reel: the projects run down the page, and scrolling through Slip slides its pages sideways ----------
+  // Each of Slip's pages gets an invisible stop in the page's normal flow, one screen apart, and the browser snaps to those
+  // stops as it does to any other page. While the reel is pinned, the scroll position decides which page is in view.
+  const reel = document.getElementById('reel'), track = reel.querySelector('.track'), bar = track.querySelector('.reel-bar');
+  const tabs = [...bar.querySelectorAll('a')];
+  const panels = [...track.querySelectorAll(':scope > .page')];
+  const others = [...document.querySelectorAll('main .work')].filter(s => !panels.includes(s));
+  const stops = panels.map((p, k) => {
+    const d = document.createElement('div');
+    d.className = 'reel-stop'; d.style.top = `calc(${k} * 100vh)`;
+    reel.insertBefore(d, track);
+    return d;
+  });
+  reel.style.setProperty('--n', panels.length);
+  const reelFits = matchMedia('(min-width: 861px) and (min-height: 520px)');
+  let reelOn = false, reelQueued = false;
+  const inReel = s => reelOn && panels.includes(s);
+  const anchorOf = s => inReel(s) ? stops[panels.indexOf(s)] : s;
+  const layoutReel = () => {
+    reelQueued = false;
+    if (!reelOn) return;
+    const W = track.clientWidth, p = clamp(-reel.getBoundingClientRect().top / innerHeight, 0, panels.length - 1);
+    bar.style.setProperty('--p', p.toFixed(4));
+    const tab = Math.round(p);
+    tabs.forEach((a, k) => { a.classList.toggle('on', k === tab); if (k === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    panels.forEach((s, k) => {
+      const u = clamp(k - p, -1, 1);            // 1: waiting on the right, 0: in view, -1: covered on the left
+      if (s._u === u) return;
+      s._u = u;
+      let x = u * W, clip = '', dim = 0;
+      if (!still && u > 0 && u < 1) clip = `polygon(${(u * W * .22).toFixed(1)}px 0, 100% 0, 100% 100%, 0 100%)`;   // a raked leading edge
+      if (!still && u < 0 && u > -1) { x = u * W * .3; dim = -u * .55; }                                           // the covered one lags behind
+      s.style.transform = u === 0 ? '' : `translate3d(${x.toFixed(1)}px, 0, 0)`;
+      s.style.clipPath = clip;
+      s.style.zIndex = k + 1;
+      s.style.setProperty('--u', u.toFixed(4));
+      s.style.setProperty('--o', Math.max(0, -u).toFixed(4));
+      s.style.setProperty('--dim', dim.toFixed(3));
+    });
+  };
+  const queueReel = () => { if (!reelQueued) { reelQueued = true; requestAnimationFrame(layoutReel); } };
+  // a page that is a little taller than the screen is scaled down to fit; if one is far too tall, Slip's pages stay vertical
+  const setReel = () => {
+    const was = reelOn, keep = pageAt();
+    let want = reelFits.matches;
+    if (want) {
+      root.classList.add('reel-on');
+      for (const s of panels) {
+        s.style.removeProperty('--fit');
+        const cs = getComputedStyle(s), room = s.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+        const fit = Math.min(1, room / s.querySelector('.grid').offsetHeight);
+        if (fit < .8) { want = false; break; }
+        s.style.setProperty('--fit', fit.toFixed(3));
+      }
+    }
+    if (!want) {
+      root.classList.remove('reel-on');
+      for (const s of panels) { s.style.cssText = ''; s._u = undefined; }
+    }
+    for (const s of others) {
+      s.classList.remove('fitted'); s.style.removeProperty('--fit');
+      if (!want) continue;
+      const cs = getComputedStyle(s), room = innerHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+      const fit = room / s.querySelector('.grid').offsetHeight;
+      if (fit < 1 && fit >= .8) { s.classList.add('fitted'); s.style.setProperty('--fit', fit.toFixed(3)); }
+    }
+    reelOn = want;
+    for (const s of panels) s._u = undefined;
+    layoutReel();
+    if (ready && was !== reelOn) anchorOf(pages[keep]).scrollIntoView({ behavior: 'auto', block: 'start' });
+  };
+  const navLinks = [...document.querySelectorAll('.nav a')];
+  const n = document.getElementById('n');
+  const count = n.parentElement;
+  const mnav = document.querySelector('.mnav'), mn = mnav.querySelector('.mn');
+  const sheet = document.getElementById('sheet');
+  const sheetLinks = [...sheet.querySelectorAll('a')];
+  const setMenu = open => {
+    root.classList.toggle('menu-open', open);
+    mnav.setAttribute('aria-expanded', open);
+    mnav.setAttribute('aria-label', open ? 'Close the section index' : 'Open the section index');
+    sheet.inert = !open;
+  };
+  sheet.inert = true;
+  mnav.addEventListener('click', () => setMenu(!root.classList.contains('menu-open')));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && root.classList.contains('menu-open')) { setMenu(false); mnav.focus(); } });
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+  let ready = false;
+  const pageAt = () => { let k = 0; pages.forEach((s, i) => { if (anchorOf(s).getBoundingClientRect().top <= 4) k = i; }); return k; };
+  // quotes have no nav entry; they count as part of the section before them
+  const ownerOf = new Map();
+  { let owner = pages[0]; for (const s of pages) { if (s.id) owner = s; ownerOf.set(s, owner); } }
+
+  // ---------- CanvaSync diagram ----------
+  const svg = document.querySelector('.sync svg');
+  const NS = 'http://www.w3.org/2000/svg';
+  const tasks = ['Read the prompt', 'Gather sources', 'Draft a thesis', 'Outline', 'First draft', 'Revise', 'Final read'];
+  const dates = ['Mar 3', 'Mar 5', 'Mar 7', 'Mar 9', 'Mar 11', 'Mar 13', 'Mar 15'];
+  const narrow = matchMedia('(max-width: 700px)');
+  let parts = [], drawn = still ? 1 : 0, raf = 0;
+
+  const el = (tag, attrs, text) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (text) e.textContent = text;
+    svg.appendChild(e);
+    return e;
+  };
+  // a and b: the point in the drawing (0 to 1) at which this piece starts and finishes
+  const add = (e, a, b) => { parts.push({ e, a, b, line: e.tagName === 'path' }); return e; };
+  const curveH = (x1, y1, x2, y2) => `M${x1} ${y1}C${(x1 + x2) / 2} ${y1} ${(x1 + x2) / 2} ${y2} ${x2} ${y2}`;
+  const line = (d, a, b) => add(el('path', { d, pathLength: 1 }), a, b);
+  const dot = (x, y, r, a, cls = '') => add(el('circle', { cx: x, cy: y, r, class: cls }), a, a + .05);
+  const text = (x, y, s, cls, a, anchor = 'start') => add(el('text', { x, y, class: cls, 'text-anchor': anchor }, s), a, a + .06);
+
+  function buildSync() {
+    svg.textContent = '';
+    svg.removeAttribute('viewBox');
+    parts = [];
+    const small = narrow.matches;
+    let A, T, D, S, rows, tx, dx;
+    if (!small) {
+      A = [22, 214]; T = [110, 140]; D = [110, 288];
+      rows = tasks.map((_, i) => 40 + i * 58); tx = 292; dx = 482; S = [dx, 452];
+    } else {
+      A = [170, 22]; T = [110, 100]; D = [230, 100];
+      rows = tasks.map((_, i) => 240 + i * 50); tx = 32; dx = 200; S = [dx, 598];
+    }
+
+    // 1. the assignment
+    dot(...A, 5, 0, 'key');
+    if (!small) text(A[0], A[1] + 26, 'Essay', 'cap', 0, 'middle');
+    else text(A[0] + 14, A[1] + 3.5, 'Essay', 'cap', 0);
+    // 2. it branches into today and the due date
+    for (const [P, label, below] of [[T, 'Today · Mar 2', false], [D, 'Due · Mar 16', true]]) {
+      line(small ? `M${A[0]} ${A[1]}C${A[0]} ${(A[1] + P[1]) / 2} ${P[0]} ${A[1]} ${P[0]} ${P[1]}` : curveH(...A, ...P), .04, .15);
+      dot(...P, 3.5, .14);
+      if (!small) text(P[0], below ? P[1] + 22 : P[1] - 14, label, 'cap', .16, 'middle');
+      else text(below ? P[0] + 12 : P[0] - 12, P[1] + 3.5, label, 'cap', .16, below ? 'start' : 'end');
+      // 3. both of them run to every task: each task is planned between today and the deadline
+      rows.forEach((y, i) => line(small
+        ? `M${P[0]} ${P[1]}C${P[0]} ${P[1] + 50} 14 ${P[1] + 40} 14 ${P[1] + 110}V${y - 14}Q14 ${y} 28 ${y}H${tx}`
+        : curveH(...P, tx, y), .22 + i * .02, .34 + i * .02));
+    }
+    rows.forEach((y, i) => {
+      const lag = i * .02;
+      dot(tx, y, 3.5, .41 + lag, 'task');
+      const t = text(tx + 13, y + 5, tasks[i], 'task', .43 + lag);
+      // 4. each task runs across to the date it should be complete by
+      const end = tx + 13 + t.getComputedTextLength() + 12;
+      line(`M${end} ${y}H${dx}`, .5 + lag, .58 + lag);
+      dot(dx, y, 3, .57 + lag);
+      text(dx + 12, y + 4, 'Complete by ' + dates[i], 'small', .59 + lag);
+    });
+    // 5. the dates chain down, one after another, from the first task to the final read and on to submission
+    const chain = [...rows, S[1]];
+    for (let i = 0; i < chain.length - 1; i++) line(`M${dx} ${chain[i]}V${chain[i + 1]}`, .72 + i * .03, .75 + i * .03);
+    dot(...S, 6, .93, 'key');
+    text(S[0] + 16, S[1] + 4, 'Submit', 'cap', .95);
+
+    // frame the drawing tightly, whatever the fonts measured
+    const b = svg.getBBox(), pad = 8;
+    svg.setAttribute('viewBox', [b.x - pad, b.y - pad, b.width + 2 * pad, b.height + 2 * pad].map(v => v.toFixed(1)).join(' '));
+    drawSync(drawn);
+  }
+
+  function drawSync(p) {
+    drawn = p;
+    for (const { e, a, b, line } of parts) {
+      const f = clamp((p - a) / (b - a));
+      const k = f * f * (3 - 2 * f);
+      if (line) e.style.strokeDashoffset = 1 - k;
+      else e.style.opacity = k;
+    }
+  }
+  function playSync() {
+    cancelAnimationFrame(raf);
+    if (still) return drawSync(1);
+    const start = performance.now() + 260, length = 1700;
+    const tick = now => {
+      const p = clamp((now - start) / length);
+      drawSync(p);
+      if (p < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+  }
+  function resetSync() { cancelAnimationFrame(raf); drawSync(still ? 1 : 0); }
+
+  buildSync();
+  narrow.addEventListener('change', buildSync);
+
+  // ---------- hardware drawings: each assembles as its page arrives, then keeps running while it is on screen ----------
+  function drawing(section, build) {
+    const svg = section.querySelector('.diag svg');
+    let parts = [], live = null, p = still ? 1 : 0, raf = 0, loop = 0, on = false, clock = 0, lastT = 0;
+    const el = (tag, attrs, text, parent = svg) => {
+      const e = document.createElementNS(NS, tag);
+      for (const k in attrs) e.setAttribute(k, attrs[k]);
+      if (text) e.textContent = text;
+      parent.appendChild(e);
+      return e;
+    };
+    const add = (e, a, b) => { parts.push({ e, a, b, line: e.tagName === 'path' && !/\b(solid|fill-hot|chain|fade)\b/.test(e.getAttribute('class') || '') }); return e; };
+    const api = {
+      el, add,
+      g: (attrs = {}, parent = svg) => el('g', attrs, '', parent),
+      path: (d, a, b, cls = '', parent) => add(el('path', { d, pathLength: 1, class: cls }, '', parent), a, b),
+      box: (x, y, w, h, a, b, cls = '', parent) => api.path(`M${x} ${y}h${w}v${h}h${-w}z`, a, b, cls, parent),
+      ring: (x, y, r, a, b, cls = '', parent) => api.path(`M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`, a, b, cls, parent),
+      text: (x, y, s, cls, a, anchor = 'start', parent) => add(el('text', { x, y, class: cls || '', 'text-anchor': anchor }, s, parent), a, a + .06),
+    };
+    const paint = v => {
+      p = v;
+      for (const { e, a, b, line } of parts) {
+        const f = clamp((v - a) / (b - a)), k = f * f * (3 - 2 * f);
+        if (line) e.style.strokeDashoffset = 1 - k; else e.style.opacity = k;
+      }
+    };
+    const rebuild = () => {
+      svg.textContent = '';
+      svg.removeAttribute('viewBox');
+      parts = [];
+      const small = narrow.matches;
+      svg.classList.toggle('s', small);
+      live = build(api, small) || null;
+      if (live) live(clock);
+      const b = svg.getBBox(), pad = 10;
+      svg.setAttribute('viewBox', [b.x - pad, b.y - pad, b.width + 2 * pad, b.height + 2 * pad].map(v => v.toFixed(1)).join(' '));
+      paint(p);
+    };
+    const tick = now => {
+      clock += lastT ? Math.min((now - lastT) / 1000, .05) : 0;
+      lastT = now;
+      live(clock);
+      loop = requestAnimationFrame(tick);
+    };
+    const spin = () => {
+      cancelAnimationFrame(loop); lastT = 0;
+      if (live && !still && on && p >= 1 && !document.hidden) loop = requestAnimationFrame(tick);
+    };
+    document.addEventListener('visibilitychange', spin);
+    rebuild();
+    narrow.addEventListener('change', rebuild);
+    return {
+      play() {
+        on = true;
+        cancelAnimationFrame(raf);
+        if (still) return paint(1);
+        const start = performance.now() + 260, length = 2300;
+        const step = now => {
+          const v = clamp((now - start) / length);
+          paint(v);
+          if (v < 1) raf = requestAnimationFrame(step); else spin();
+        };
+        raf = requestAnimationFrame(step);
+      },
+      reset() { on = false; cancelAnimationFrame(raf); cancelAnimationFrame(loop); clock = 0; if (live) live(0); paint(still ? 1 : 0); },
+    };
+  }
+
+  // a fan: a hub and curved blades in a group that turns; spin-up eases in over the first second and a half.
+  // Seen at an angle (ry differs from rx) it squashes to an ellipse, and its blades fade in instead of drawing.
+  const fan = (api, cx, cy, rx, a, n = 7, ry = rx) => {
+    const r = Math.max(rx, ry), flat = rx !== ry, cls = flat ? 'fade' : '';
+    api.path(`M${cx - rx} ${cy}a${rx} ${ry} 0 1 0 ${2 * rx} 0a${rx} ${ry} 0 1 0 ${-2 * rx} 0`, a, a + .08);
+    const g = api.g();
+    api.ring(0, 0, r * .22, a + .04, a + .1, cls, g);
+    for (let i = 0; i < n; i++) {
+      const t = i / n * Math.PI * 2;
+      const P = (rr, aa) => `${(rr * Math.cos(aa)).toFixed(1)} ${(rr * Math.sin(aa)).toFixed(1)}`;
+      api.path(`M${P(r * .26, t)}Q${P(r * .62, t + .32)} ${P(r * .86, t + .62)}`, a + .05 + i * .01, a + .12 + i * .01, cls, g);
+    }
+    const squash = flat ? ` scale(${(rx / r).toFixed(3)} ${(ry / r).toFixed(3)})` : '';
+    return turns => g.setAttribute('transform', `translate(${cx} ${cy})${squash} rotate(${(turns * 360 % 360).toFixed(2)})`);
+  };
+  const spinUp = (t, rate, T = 1.5) => rate * (t < T ? t * t / (2 * T) : t - T / 2);
+
+  // parallel strands along a polyline with rounded bends, for cable bundles. Each offset is one
+  // strand, measured to the right of the direction of travel; at every bend the strands share a centre, so they stay parallel.
+  const strands = (api, pts, offsets, a, b, cls = 'hot', r = 10) => {
+    const dir = pts.slice(1).map((q, i) => { const dx = q[0] - pts[i][0], dy = q[1] - pts[i][1], L = Math.hypot(dx, dy); return [dx / L, dy / L]; });
+    const f = (x, y) => `${x.toFixed(2)} ${y.toFixed(2)}`;
+    offsets.forEach((o, k) => {
+      const P = pts.map((p, i) => {
+        const u = dir[Math.min(i, dir.length - 1)], v = dir[Math.max(i - 1, 0)];
+        const nx = -(u[1] + v[1]), ny = u[0] + v[0], m = Math.hypot(nx, ny), c = (nx * -u[1] + ny * u[0]) / m;
+        return [p[0] + o * nx / m / c, p[1] + o * ny / m / c];
+      });
+      let d = `M${f(...P[0])}`;
+      for (let i = 1; i < P.length - 1; i++) {
+        const v = dir[i - 1], u = dir[i], turn = Math.sign(v[0] * u[1] - v[1] * u[0]);
+        const half = Math.acos(Math.max(-1, Math.min(1, v[0] * u[0] + v[1] * u[1]))) / 2;
+        const cut = (r - o * turn) * Math.tan(half), [x, y] = P[i];
+        d += `L${f(x - v[0] * cut, y - v[1] * cut)}Q${f(x, y)} ${f(x + u[0] * cut, y + u[1] * cut)}`;
+      }
+      api.path(d + `L${f(...P[P.length - 1])}`, a + k * .01, b + k * .01, cls);
+    });
+  };
+
+  // PCs: my own build seen through the side panel, the back of the case on the left. The parts go in in
+  // build order, the cables are routed last, and then the processor's fan and the case fans start.
+  const pcDrawing = (api, small) => {
+    const { box, path, ring } = api;
+    box(-8, -8, 396, 406, 0, .1);                                         // the case
+    box(0, 0, 356, 390, .02, .1);                                         // the side-panel opening
+    path('M367 18V372M377 18V372', .06, .14, 'faint');                    // front mesh
+    box(232, 70, 14, 58, .1, .14); box(232, 172, 14, 42, .11, .15);       // cable cut-outs in the tray
+    path('M48 160V34H214V246M48 210V246', .1, .18);                        // motherboard, behind the card and the cover
+    box(52, 40, 20, 92, .16, .2);                                         // rear I/O cover
+    box(84, 40, 72, 12, .18, .22);                                        // power-stage heatsink
+    box(206, 96, 8, 26, .2, .23);                                         // main power header
+    path('M72 226H160', .2, .24);                                         // a second card slot
+    box(172, 214, 32, 22, .22, .26);                                      // chipset heatsink
+    // the stock cooler, seen face on: a square fin stack under a round shroud, a lit ring and the fan inside it
+    box(81, 61, 84, 84, .26, .32, 'faint');
+    path([[81, 61, 1, 1], [165, 61, -1, 1], [81, 145, 1, -1], [165, 145, -1, -1]]
+      .map(([x, y, sx, sy]) => [4, 8, 12].map(k => `M${x + sx * k} ${y}L${x} ${y + sy * k}`).join('')).join(''), .28, .34, 'faint');
+    ring(123, 103, 42, .28, .34);
+    ring(123, 103, 38, .32, .38, 'hot');
+    const cooler = fan(api, 123, 103, 33, .34);
+    box(176, 50, 8, 104, .38, .43); box(188, 50, 8, 104, .4, .45);        // memory
+    box(100, 150, 64, 7, .44, .48);                                       // drive heatsink
+    box(8, 160, 176, 50, .48, .56);                                       // graphics card, reaching back to its bracket
+    path('M8 156V214M0 222H8M0 232H8M0 242H8', .5, .54);                  // its bracket, then the empty slot covers
+    path('M8 178H184', .52, .56);
+    path('M30 184Q20 194 34 200H122', .54, .58);                          // its heat pipe
+    box(184, 178, 6, 12, .56, .58);                                       // its power socket
+    path('M0 246H312V390', .58, .64);                                     // cover over the power supply
+    box(6, 300, 116, 84, .62, .7);                                        // power supply
+    box(44, 322, 64, 40, .66, .7, 'faint');
+    const fans = [
+      fan(api, 24, 92, 18, .7, 7, 48),                                    // back
+      fan(api, 107, 20, 50, .72, 7, 13), fan(api, 218, 20, 50, .74, 7, 13), // top
+      fan(api, 334, 104, 17, .76, 7, 44), fan(api, 334, 200, 17, .78, 7, 44), fan(api, 334, 296, 17, .8, 7, 44), // front
+    ];
+    strands(api, [[214, 109], [232, 109]], [-4.5, -1.5, 1.5, 4.5], .84, .9);            // main power into the tray
+    strands(api, [[239, 214], [239, 246]], [-3, 0, 3], .86, .92);                        // cables down to the power supply
+    strands(api, [[190, 184], [222, 184], [222, 246]], [-2.5, 0, 2.5], .88, .96);        // graphics card power
+    return t => { cooler(spinUp(t, 1.1)); for (const f of fans) f(spinUp(t, .7)); };
+  };
+
+  // a closed chain or belt wrapped clockwise around circles [x, y, r] listed in clockwise order
+  const belt = circles => {
+    const n = circles.length, cx = circles.reduce((s, c) => s + c[0], 0) / n, cy = circles.reduce((s, c) => s + c[1], 0) / n;
+    const segs = circles.map((c1, i) => {
+      const c2 = circles[(i + 1) % n], dx = c2[0] - c1[0], dy = c2[1] - c1[1], d = Math.hypot(dx, dy);
+      const al = Math.acos((c1[2] - c2[2]) / d);
+      const pick = [al, -al].map(s => [(dx * Math.cos(s) - dy * Math.sin(s)) / d, (dx * Math.sin(s) + dy * Math.cos(s)) / d])
+        .sort((u, v) => ((v[0] * ((c1[0] + c2[0]) / 2 - cx) + v[1] * ((c1[1] + c2[1]) / 2 - cy)) - (u[0] * ((c1[0] + c2[0]) / 2 - cx) + u[1] * ((c1[1] + c2[1]) / 2 - cy))))[0];
+      return [[c1[0] + c1[2] * pick[0], c1[1] + c1[2] * pick[1]], [c2[0] + c2[2] * pick[0], c2[1] + c2[2] * pick[1]]];
+    });
+    const f = p => `${p[0].toFixed(2)} ${p[1].toFixed(2)}`;
+    let d = `M${f(segs[0][0])}`;
+    segs.forEach((s, i) => {
+      const c = circles[(i + 1) % n], next = segs[(i + 1) % n][0];
+      const a0 = Math.atan2(s[1][1] - c[1], s[1][0] - c[0]), a1 = Math.atan2(next[1] - c[1], next[0] - c[0]);
+      const sweep = ((a1 - a0) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI);
+      d += `L${f(s[1])}A${c[2]} ${c[2]} 0 ${sweep > Math.PI ? 1 : 0} 1 ${f(next)}`;
+    });
+    return d + 'Z';
+  };
+
+  // V8: two banks at ninety degrees over one crankshaft, each with two overhead cams driven by a timing chain;
+  // once assembled, the crank turns, the cams follow at half its speed and the cylinders fire in turn
+  const v8Drawing = (api, small) => {
+    const { box, path, ring, text, g } = api;
+    const r = 34, L = 112, B = 62, pH = 34, w = 2 * Math.PI * .8;
+    const rc = 8, rcam = 2 * rc, camX = 24, camY = -218;           // a cam sprocket twice the crank's size turns at half its speed
+    const banks = [-45, 45].map((deg, k) => {
+      const grp = g({ transform: `rotate(${deg})` });
+      const a = .04 + k * .06;
+      const chain = api.add(api.el('path', { d: belt([[0, 0, rc], [-camX, camY, rcam], [camX, camY, rcam]]), class: 'chain' }, '', grp), .76 + k * .04, .88 + k * .04);
+      path(`M${-B / 2} -52V-182M${B / 2} -52V-182`, a, a + .14, '', grp);
+      box(-B / 2 - 10, -200, B + 20, 18, a + .14, a + .22, '', grp);
+      path('M0 -200V-214', a + .2, a + .24, 'thick', grp);
+      const cams = [-camX, camX].map((x, j) => {
+        ring(x, camY, rcam, a + .22 + j * .03, a + .3 + j * .03, '', grp);
+        const lobe = g({}, grp);
+        path(`M${x - 7} ${camY}A7 7 0 0 0 ${x + 7} ${camY}L${x + 2.6} ${camY - 10.5}Q${x} ${camY - 13.5} ${x - 2.6} ${camY - 10.5}Z`, a + .26 + j * .03, a + .34 + j * .03, 'hot', lobe);
+        return { lobe, x, phase: j ? 100 : -100 };
+      });
+      const spark = g({}, grp);
+      for (const [x1, y1, x2, y2] of [[-8, -180, -15, -171], [0, -180, 0, -168], [8, -180, 15, -171]]) api.el('path', { d: `M${x1} ${y1}L${x2} ${y2}`, class: 'hot', pathLength: 1 }, '', spark);
+      spark.style.opacity = 0;
+      const piston = g({}, grp);
+      box(-B / 2 + 3, -pH / 2, B - 6, pH, .34 + k * .05, .44 + k * .05, '', piston);
+      path(`M${-B / 2 + 3} ${-pH / 2 + 7}h${B - 6}M${-B / 2 + 3} ${-pH / 2 + 12}h${B - 6}`, .4 + k * .05, .48 + k * .05, 'faint', piston);
+      const rod = path('M0 0L0 0', .52 + k * .04, .62 + k * .04, 'thick');
+      const rad = deg * Math.PI / 180;
+      return { rad, u: [Math.sin(rad), -Math.cos(rad)], piston, rod, spark, chain, cams };
+    });
+    ring(0, 0, 50, .5, .62);
+    const arm = path('M0 0L0 0', .6, .68, 'thick');
+    ring(0, 0, rc, .6, .66);
+    const pin = g();
+    ring(0, 0, 8, .64, .7, 'hot', pin);
+    path('M-182.5 -182.5A258 258 0 0 1 182.5 -182.5', .84, .94, 'faint');
+    text(0, -266, '90°', 'note', .92, 'middle');
+    text(0, 82, 'Crankshaft', 'cap', .66, 'middle');
+    text(-148, -26, 'Piston', 'cap', .46, 'end');
+    text(152, -24, 'Connecting rod', 'cap', .62, 'start');
+    text(-136, -78, 'Cylinder', 'cap', .2, 'end');
+    text(136, -78, 'Timing chain', 'cap', .9, 'start');
+    text(-196, -182, 'Camshafts', 'cap', .36, 'end');
+    return t => {
+      const th = still ? .5 : w * t + .5;
+      const px = r * Math.sin(th), py = -r * Math.cos(th);
+      arm.setAttribute('d', `M0 0L${px.toFixed(2)} ${py.toFixed(2)}`);
+      pin.setAttribute('transform', `translate(${px.toFixed(2)} ${py.toFixed(2)})`);
+      banks.forEach((b, k) => {
+        b.chain.style.strokeDashoffset = (-rc * th).toFixed(2);
+        for (const c of b.cams) c.lobe.setAttribute('transform', `rotate(${(th * 90 / Math.PI + c.phase).toFixed(2)} ${c.x} ${camY})`);
+        const along = px * b.u[0] + py * b.u[1];
+        const s = along + Math.sqrt(L * L - (r * r - along * along));
+        b.piston.setAttribute('transform', `translate(0 ${(-s).toFixed(2)})`);
+        b.rod.setAttribute('d', `M${px.toFixed(2)} ${py.toFixed(2)}L${(b.u[0] * s).toFixed(2)} ${(b.u[1] * s).toFixed(2)}`);
+        const c = ((th - b.rad - k * 2 * Math.PI) % (4 * Math.PI) + 4 * Math.PI) % (4 * Math.PI);
+        b.spark.style.opacity = still || t === 0 ? 0 : Math.max(0, 1 - c / .6);
+      });
+    };
+  };
+
+  // laser microphone: the beam bounces off the glass onto the photodiode; the signal runs through the capacitor and amplifier to the jack
+  const laserDrawing = api => {
+    const { box, path, text, g } = api;
+    const G = [260, 74], Lz = [440, 262], D = [80, 262];
+    // the room: sound reaching the window
+    const waves = [14, 27, 40].map((rr, i) => path(`M${G[0] - rr} ${G[1] - 46}A${rr} ${rr} 0 0 0 ${G[0] + rr} ${G[1] - 46}`, .02 + i * .03, .1 + i * .03));
+    text(G[0], G[1] - 64, 'Sound in the room', 'cap', .04, 'middle');
+    const glass = g();
+    path(`M${G[0] - 74} ${G[1]}H${G[0] + 74}`, .1, .2, 'thick', glass);
+    text(G[0] + 86, G[1] + 5, 'Window glass', 'note', .18);
+    // the laser, aimed at the glass
+    const aim = Math.atan2(G[1] - Lz[1], G[0] - Lz[0]) * 180 / Math.PI;
+    const body = g({ transform: `translate(${Lz[0]} ${Lz[1]}) rotate(${aim.toFixed(2)})` });
+    box(-74, -11, 74, 22, .2, .28, '', body);
+    box(-84, -6, 10, 12, .24, .3, '', body);
+    text(Lz[0] - 14, Lz[1] + 30, 'Laser', 'cap', .28, 'end');
+    path(`M${Lz[0]} ${Lz[1]}L${G[0]} ${G[1]}`, .3, .42, 'beam');
+    const back = path(`M${G[0]} ${G[1]}L${D[0]} ${D[1]}`, .42, .54, 'beam');
+    // the photodiode, facing the glass
+    const face = Math.atan2(G[1] - D[1], G[0] - D[0]) * 180 / Math.PI;
+    const diode = g({ transform: `translate(${D[0]} ${D[1]}) rotate(${(face + 180).toFixed(2)})` });
+    path('M0 -9A9 9 0 0 0 0 9', .52, .58, 'hot', diode);
+    box(0, -9, 16, 18, .52, .58, '', diode);
+    text(D[0] - 20, D[1] - 16, 'Photodiode', 'note', .56, 'end');
+    // its leads, now soldered where the amplifier's microphone was
+    path(`M${D[0] - 6} ${D[1] + 12}V350H210`, .58, .68);
+    path(`M${D[0] + 6} ${D[1] + 12}V394H210`, .58, .68);
+    box(210, 328, 124, 88, .7, .78);
+    box(250, 358, 44, 28, .74, .8);
+    text(272, 446, 'Mic amplifier', 'cap', .78, 'middle');
+    text(272, 306, 'Diode soldered where the mic was', 'note', .8, 'middle');
+    path('M334 372H366', .82, .86);
+    box(366, 361, 34, 22, .85, .89);
+    path('M400 372H418', .87, .9, 'thick');
+    text(383, 344, 'Audio jack', 'cap', .9, 'middle');
+    const out = [432, 372, 74];
+    const wave = path(`M${out[0]} ${out[1]}h${out[2]}`, .92, .98, 'hot');
+    // the fix: a ceramic capacitor across the diode's leads
+    path('M140 350V368M131 368H149M131 376H149M140 376V394', .92, .98, 'hot');
+    text(140, 446, 'Ceramic', 'cap', .94, 'middle');
+    text(140, 464, 'capacitor', 'cap', .94, 'middle');
+    return t => {
+      const v = Math.sin(t * 21) * Math.sin(t * 2.7 + 1);
+      glass.setAttribute('transform', `translate(0 ${(v * .9).toFixed(2)})`);
+      back.setAttribute('d', `M${G[0]} ${(G[1] + v * .9).toFixed(2)}L${(D[0] - v * 2.4).toFixed(2)} ${(D[1] - v * 1.2).toFixed(2)}`);
+      waves.forEach((w, i) => { w.style.opacity = t ? (.25 + .75 * Math.max(0, Math.sin((t * 1.3 - (2 - i) / 3) * Math.PI * 2))).toFixed(3) : ''; });
+      if (t) {
+        let d = `M${out[0]} ${out[1]}`;
+        for (let x = 0; x <= out[2]; x += 2) {
+          const a = Math.sin(x / out[2] * Math.PI);
+          d += `L${out[0] + x} ${(out[1] - a * 9 * Math.sin(x * .45 - t * 14) * (.6 + .4 * Math.sin(t * 2.7 + x * .05))).toFixed(2)}`;
+        }
+        wave.setAttribute('d', d);
+      }
+    };
+  };
+
+  const drawings = new Map([
+    [document.getElementById('canvasync'), { play: playSync, reset: resetSync }],
+    [document.getElementById('pcs'), drawing(document.getElementById('pcs'), pcDrawing)],
+    [document.getElementById('v8'), drawing(document.getElementById('v8'), v8Drawing)],
+    [document.getElementById('laser'), drawing(document.getElementById('laser'), laserDrawing)],
+  ]);
+
+  // the reel starts once the drawings are in, since they set how tall the projects are
+  setReel();
+  reelFits.addEventListener('change', setReel);
+  let reelResize = 0;
+  addEventListener('resize', () => { cancelAnimationFrame(reelResize); reelResize = requestAnimationFrame(setReel); });
+  addEventListener('scroll', queueReel, { passive: true });
+  // a link to one of Slip's pages from elsewhere lands on its stop. The browser would keep pulling the panel itself into view
+  // while the page loads, so the address loses its #project until then, and gets it back once the page is in place.
+  {
+    const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (t && inReel(t)) {
+      history.replaceState(null, '', location.pathname + location.search);
+      const land = () => anchorOf(t).scrollIntoView({ behavior: 'auto', block: 'start' });
+      land();
+      addEventListener('load', () => { land(); requestAnimationFrame(land); });
+    }
+  }
+  // tabbing into a page that is off to the side brings it into view
+  document.addEventListener('focusin', e => {
+    const s = reelOn && e.target.closest && e.target.closest('.track > .page');
+    if (s && Math.abs(anchorOf(s).getBoundingClientRect().top) > 2) anchorOf(s).scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  // ---------- entrances: a page plays its entrance once it fills a third of the screen ----------
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      const s = e.target, r = e.boundingClientRect, v = e.intersectionRect;
+      const seen = (v.width / Math.min(r.width, innerWidth)) * (v.height / Math.min(r.height, innerHeight));
+      if (seen >= .3) {
+        if (!s.classList.contains('in')) {
+          s.classList.add('in');
+          drawings.get(s)?.play();
+          // fetch the next page's picture while this one is being read
+          const next = pages[pages.indexOf(s) + 1];
+          if (next) next.querySelectorAll('img[loading="lazy"]').forEach(img => { img.loading = 'eager'; });
+        }
+      } else if (v.width * v.height < 1 && s.classList.contains('in')) {
+        // fully off screen: reset so it plays again next time
+        s.classList.remove('in');
+        drawings.get(s)?.reset();
+      }
+    }
+  }, { threshold: Array.from({ length: 21 }, (_, i) => i / 20) });
+  pages.forEach(s => io.observe(s));
+
+  // ---------- where we are: counter, nav, address bar, rail colours ----------
+  let current = null, rail = null, queued = false;
+  function update() {
+    queued = false;
+    const mid = innerHeight / 2;
+    let at = pages[0];
+    for (const s of pages) if (anchorOf(s).getBoundingClientRect().top <= mid) at = s;
+
+    const theme = at.dataset.theme || '';
+    if (theme !== rail) {
+      rail = theme;
+      if (theme) root.dataset.rail = theme; else delete root.dataset.rail;
+      themeMeta.content = getComputedStyle(at).backgroundColor;
+      root.style.setProperty('--page-bg', themeMeta.content);
+    }
+    const active = ownerOf.get(at);
+    if (active !== current) {
+      current = active;
+      const i = named.indexOf(active);
+      n.textContent = mn.textContent = String(Math.max(i, 1)).padStart(2, '0');
+      count.classList.toggle('off', i === 0);
+      mnav.classList.toggle('top', i === 0);
+      navLinks.forEach((a, k) => a.classList.toggle('on', k === i));
+      sheetLinks.forEach((a, k) => a.classList.toggle('on', k === i));
+    }
+    if (ready) {
+      const hash = active === named[0] ? '' : '#' + active.id;
+      if (location.hash !== hash) history.replaceState(null, '', hash || location.pathname + location.search);
+    }
+  }
+  const request = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+  addEventListener('scroll', request, { passive: true });
+  addEventListener('resize', request);
+  update();
+  // the browser jumps to #id itself while loading; only start rewriting the address once it has
+  addEventListener('load', () => { ready = true; request(); });
+
+  // hero monogram: centre it on the name, measured without the entrance offset
+  const hero = pages[0], heroName = hero.querySelector('h1');
+  const centreMark = () => {
+    const box = hero.getBoundingClientRect(), r = heroName.getBoundingClientRect();
+    const shift = new DOMMatrix(getComputedStyle(heroName).transform).m42 || 0;
+    hero.style.setProperty('--cy', (r.top - box.top - shift + r.height / 2).toFixed(1) + 'px');
+  };
+  centreMark();
+  addEventListener('resize', centreMark);
+  addEventListener('load', centreMark);
+  document.fonts && document.fonts.ready.then(centreMark);
+
+  // light / dark switch
+  const modeBtn = document.querySelector('.mode');
+  const syncMode = () => {
+    const dark = root.dataset.mode === 'dark';
+    modeBtn.setAttribute('aria-pressed', dark);
+    modeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  };
+  syncMode();
+  modeBtn.addEventListener('click', () => {
+    const dark = root.dataset.mode !== 'dark';
+    if (dark) root.dataset.mode = 'dark'; else delete root.dataset.mode;
+    try { localStorage.setItem('mode', dark ? 'dark' : 'light'); } catch (e) {}
+    syncMode();
+    rail = null; update();
+  });
+
+  // in-page links glide to the start of their page
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest('a[href^="#"]');
+    if (!a) return;
+    const t = document.getElementById(a.getAttribute('href').slice(1));
+    if (!t) return;
+    ev.preventDefault();
+    if (root.classList.contains('menu-open')) {
+      // jump straight there behind the sheet, then lift the sheet to reveal it
+      setMenu(false);
+      anchorOf(t).scrollIntoView({ behavior: 'auto', block: 'start' });
+    } else {
+      anchorOf(t).scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+    }
+    // keyboard users continue from the page they jumped to
+    if (!t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
+    t.focus({ preventScroll: true });
+  });
+
+  // ---------- keyboard: one key, one page ----------
+  let aim = -1, aimTimer = 0;
+  const release = () => { aim = -1; clearTimeout(aimTimer); };
+  addEventListener('scrollend', release);
+  addEventListener('keydown', e => {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || root.classList.contains('menu-open')) return;
+    const t = e.target;
+    if (t.closest && t.closest('input, textarea, select, [contenteditable], [contenteditable=""]')) return;
+    let dir = 0;
+    switch (e.key) {
+      case 'ArrowDown': case 'PageDown': case 'j': case 'J': dir = 1; break;
+      case 'ArrowUp': case 'PageUp': case 'k': case 'K': dir = -1; break;
+      // left and right move through Slip's pages while they are on screen
+      case 'ArrowRight': case 'ArrowLeft':
+        if (!inReel(pages[aim >= 0 ? aim : pageAt()])) return;
+        dir = e.key === 'ArrowRight' ? 1 : -1; break;
+      case ' ': if (t.closest && t.closest('button, summary')) return; dir = e.shiftKey ? -1 : 1; break;
+      case 'Home': dir = -99; break;
+      case 'End': dir = 99; break;
+      default: return;
+    }
+    if (e.repeat && Math.abs(dir) === 1) { e.preventDefault(); return; }
+    const from = aim >= 0 ? aim : pageAt();
+    // a page taller than the screen (on small screens) is read through before moving on
+    if (aim < 0 && Math.abs(dir) === 1) {
+      const r = anchorOf(pages[from]).getBoundingClientRect();
+      if (dir > 0 && r.bottom > innerHeight + 4) return;
+      if (dir < 0 && r.top < -4) return;
+    }
+    const to = clamp(from + dir, 0, pages.length - 1);
+    e.preventDefault();
+    if (to === from && aim < 0) return;
+    if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && !inReel(pages[to])) return;
+    aim = to;
+    clearTimeout(aimTimer); aimTimer = setTimeout(release, 1200);
+    anchorOf(pages[to]).scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  // ---------- mouse wheel and trackpad: one burst of scrolling, one page ----------
+  // Left alone, a browser settles a mandatory snap on whichever page is nearest when the wheel stops,
+  // so a few notches of a mouse wheel crept forward and then slid back to where they started.
+  const snapping = matchMedia('(min-height: 520px)');
+  let wheelLock = false, wheelSum = 0, lastWheel = 0, lastScroll = 0, wheelTimer = 0;
+  addEventListener('scroll', () => { lastScroll = performance.now(); }, { passive: true });
+  // free the wheel once it has been quiet for a moment and the page has stopped moving
+  const unlockWheel = () => {
+    clearTimeout(wheelTimer);
+    const now = performance.now(), wait = Math.max(160 - (now - lastWheel), 120 - (now - lastScroll));
+    if (wait > 0) wheelTimer = setTimeout(unlockWheel, wait + 10); else { wheelLock = false; wheelSum = 0; }
+  };
+  addEventListener('wheel', e => {
+    if (!snapping.matches || e.ctrlKey || e.defaultPrevented || root.classList.contains('menu-open')) return;
+    if (e.target.closest && e.target.closest('.thumbs') && Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    // a sideways swipe moves through Slip's pages, and is left to the browser everywhere else
+    const sideways = Math.abs(e.deltaX) > Math.abs(e.deltaY), raw = sideways ? e.deltaX : e.deltaY;
+    if (sideways && !inReel(pages[pageAt()])) return;
+    // anything that scrolls on its own (the message box) keeps the wheel
+    for (let t = e.target; t && t.nodeType === 1 && t !== document.body; t = t.parentElement) {
+      if (t.scrollHeight > t.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(t).overflowY)) return;
+    }
+    const dy = e.deltaMode === 1 ? raw * 40 : e.deltaMode === 2 ? raw * innerHeight : raw;
+    if (!dy) return;
+    const dir = Math.sign(dy), from = pageAt(), now = performance.now();
+    if (!wheelLock) {
+      // a page taller than the screen is read through before moving on
+      const r = anchorOf(pages[from]).getBoundingClientRect();
+      if ((dir > 0 && r.bottom > innerHeight + 4) || (dir < 0 && r.top < -4)) return;
+    }
+    e.preventDefault();
+    // a fresh notch of a mouse wheel after the page has landed starts the next move straight away;
+    // a trackpad's coasting tail is ignored until it dies down
+    if (wheelLock && now - lastScroll > 120 && (e.deltaMode || Math.abs(raw) >= 50)) wheelLock = false;
+    const gap = now - lastWheel;
+    lastWheel = now;
+    if (wheelLock) { unlockWheel(); return; }
+    if (gap > 200 || Math.sign(wheelSum) !== dir) wheelSum = 0;
+    wheelSum += dy;
+    if (Math.abs(wheelSum) < 12) return;    // a resting finger on a trackpad
+    wheelLock = true; wheelSum = 0;
+    const to = clamp(from + dir, 0, pages.length - 1);
+    if (to !== from && !(sideways && !inReel(pages[to]))) anchorOf(pages[to]).scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+    unlockWheel();
+  }, { passive: false });
+
+  // ---------- parallax for browsers without scroll-driven animations (Firefox, older Safari) ----------
+  if (!still && !(window.CSS && CSS.supports('animation-timeline: view()'))) {
+    const heroInner = hero.querySelector('.inner');
+    let layers = [], pxQueued = false;
+    const measure = () => {
+      layers = pages.map(s => [...s.querySelectorAll('.px')].map(e => {
+        e.style.transform = '';
+        const v = getComputedStyle(e).getPropertyValue('--p').trim(), p = parseFloat(v) || 0;
+        return { e, p: v.endsWith('vh') ? p * innerHeight / 100 : p };
+      }).filter(l => l.p));
+    };
+    const paint = () => {
+      pxQueued = false;
+      const H = innerHeight, rects = pages.map(s => s.getBoundingClientRect());
+      pages.forEach((s, i) => {
+        const r = rects[i], t = clamp((H - r.top) / (H + r.height));
+        for (const l of layers[i]) l.e.style.transform = `translate3d(0, ${(l.p * (1 - 2 * t)).toFixed(1)}px, 0)`;
+      });
+      // the landing page's name drifts up and fades as the page leaves
+      const r = rects[0], b0 = Math.min(r.height, H), x = clamp((b0 - r.bottom) / b0);
+      heroInner.style.transform = x ? `translate3d(0, ${(-.24 * H * x).toFixed(1)}px, 0)` : '';
+      heroInner.style.opacity = x ? (1 - x).toFixed(3) : '';
+    };
+    const queuePx = () => { if (!pxQueued) { pxQueued = true; requestAnimationFrame(paint); } };
+    measure(); paint();
+    addEventListener('scroll', queuePx, { passive: true });
+    addEventListener('resize', () => { measure(); queuePx(); });
+  }
+
+  // ---------- rain on the last page: fine, sharp streaks; still under reduced motion, paused when out of sight ----------
+  const finale = document.querySelector('.motto'), cv = finale.querySelector('.rain'), cx = cv.getContext('2d');
+  const SLANT = .16;
+  let drops = [], W = 0, H = 0, dpr = 1, rainRaf = 0, last = 0, onScreen = false;
+  const seed = d => {
+    const z = Math.random();                         // 0 is far away, 1 is close
+    d.z = z;
+    d.len = 10 + z * 26;
+    d.v = 520 + z * 640;                             // px per second
+    d.a = .1 + z * .26;
+    d.x = Math.random() * (W + H * SLANT);
+    d.y = Math.random() * -H;
+    return d;
+  };
+  function sizeRain() {
+    const r = finale.getBoundingClientRect();
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    W = r.width; H = r.height;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    const want = Math.round(W * H / 7200);
+    drops = Array.from({ length: want }, () => { const d = seed({}); d.y = Math.random() * H; return d; });
+    drawRain(0);
+  }
+  function drawRain(dt) {
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    cx.clearRect(0, 0, W, H);
+    cx.lineWidth = 1;
+    cx.lineCap = 'butt';
+    for (const d of drops) {
+      d.y += d.v * dt;
+      d.x -= d.v * dt * SLANT;
+      if (d.y - d.len > H || d.x < -40) seed(d);
+      cx.strokeStyle = `rgba(214, 226, 238, ${d.a})`;
+      cx.beginPath();
+      cx.moveTo(d.x, d.y);
+      cx.lineTo(d.x + d.len * SLANT, d.y - d.len);
+      cx.stroke();
+    }
+  }
+  const rainTick = now => {
+    const dt = last ? Math.min((now - last) / 1000, .05) : 0;
+    last = now;
+    drawRain(dt);
+    rainRaf = requestAnimationFrame(rainTick);
+  };
+  const runRain = () => {
+    cancelAnimationFrame(rainRaf); last = 0;
+    if (!still && onScreen && !document.hidden) rainRaf = requestAnimationFrame(rainTick);
+  };
+  if (still) finale.classList.add('still');
+  new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; runRain(); }).observe(finale);
+  document.addEventListener('visibilitychange', runRain);
+  let rainSized = 0;
+  addEventListener('resize', () => { clearTimeout(rainSized); rainSized = setTimeout(sizeRain, 150); });
+  sizeRain();
+})();
+</script>
+</body>
+</html>
